@@ -6,7 +6,7 @@ import json
 
 from datasets import Dataset
 import torch
-from transformers import AutoTokenizer,AutoModelForCausalLM, DataCollatorForLanguageModeling
+from transformers import AutoTokenizer,AutoModelForCausalLM
 from peft import LoraConfig, get_peft_model
 from trl import SFTConfig, SFTTrainer
 
@@ -67,6 +67,7 @@ class FineTuning:
         logging_steps=logging_steps,
         report_to=report_to, 
         bf16=self.use_bf16, 
+        max_length=256,  # zelfde afkapping als in de tutorial
         disable_tqdm=False)
 
     def _prepare_peft_model(self):
@@ -91,20 +92,6 @@ class FineTuning:
         
         return datapoint
     
-    def _format_chat(self, example):
-        # Format the training and validation prompts
-        return {
-            "text": self.tokenizer.apply_chat_template(
-                example["messages"],
-                tokenize=False,
-                add_generation_prompt=False,
-            )
-        }
-    
-    def _tokenize(self, example):
-        # Tokenize without padding; DataCollatorForLanguageModeling pads dynamically per batch
-        return self.tokenizer(example["text"], truncation=True, max_length=256, padding=False)
-
     def train(self, training_set: list[dict], validation_set: list[dict], fold: int, output_dir: str):
         self._prepare_peft_model()
 
@@ -118,21 +105,10 @@ class FineTuning:
         training_dataset = Dataset.from_dict(training_set)
         validation_dataset = Dataset.from_dict(validation_set)
 
-        training_dataset = training_dataset.map(self._format_chat)
-        validation_dataset = validation_dataset.map(self._format_chat)
-
-        tokenized_training_dataset = training_dataset.map(self._tokenize, batched=True, batch_size=16, remove_columns=training_dataset.column_names)
-        tokenized_validation_dataset = validation_dataset.map(self._tokenize, batched=True, batch_size=16, remove_columns=validation_dataset.column_names)
-
-        tokenized_training_dataset = tokenized_training_dataset.with_format("torch")
-        tokenized_validation_dataset = tokenized_validation_dataset.with_format("torch")
-
-        # Create the data collator
-        data_collator = DataCollatorForLanguageModeling(tokenizer=self.tokenizer, mlm=False)
-
-        # Train the LoRA adapter
-        trainer = SFTTrainer(model=self.model, args=self.training_args, train_dataset=tokenized_training_dataset, 
-                            eval_dataset=tokenized_validation_dataset, data_collator=data_collator, processing_class=self.tokenizer)
+        # Train the LoRA adapter. Nieuwere trl tokeniseert de chatberichten zelf (chat template + padding);
+        # de eigen tokenisatie + DataCollatorForLanguageModeling uit de tutorial werkt niet meer met trl 1.x.
+        trainer = SFTTrainer(model=self.model, args=self.training_args, train_dataset=training_dataset,
+                            eval_dataset=validation_dataset, processing_class=self.tokenizer)
 
         trainer.train()
 
