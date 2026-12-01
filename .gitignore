@@ -15,3 +15,6 @@ data/
 *.pkl
 *.ckpt
 *.pickle
+
+# Snellius job-logs
+logs/
