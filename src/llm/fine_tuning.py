@@ -13,10 +13,11 @@ from trl import SFTConfig, SFTTrainer
 from src.llm.stance_prompt import INSTRUCTION, LABEL_TO_LETTER
 
 class FineTuning:
-    def __init__(self, device: str, model_name: str, use_bf16: bool):
+    def __init__(self, device: str, model_name: str, use_bf16: bool, completion_only: bool = False):
         self.device = device
         self.model_name = model_name
         self.use_bf16 = use_bf16
+        self.completion_only = completion_only
 
         self._load_tokenizer_and_model()
     
@@ -99,8 +100,14 @@ class FineTuning:
         training_set = [self._create_text_from_example(x) for x in training_set]
         validation_set = [self._create_text_from_example(x) for x in validation_set]
 
-        training_set = {"messages": training_set}
-        validation_set = {"messages": validation_set}
+        if self.completion_only:
+            # prompt + antwoord apart: trl rekent de loss dan alleen over het antwoord (A/B/C),
+            # niet over de lange instructie en de tweet
+            training_set = {"prompt": [m[:2] for m in training_set], "completion": [m[2:] for m in training_set]}
+            validation_set = {"prompt": [m[:2] for m in validation_set], "completion": [m[2:] for m in validation_set]}
+        else:
+            training_set = {"messages": training_set}
+            validation_set = {"messages": validation_set}
 
         training_dataset = Dataset.from_dict(training_set)
         validation_dataset = Dataset.from_dict(validation_set)
@@ -161,6 +168,7 @@ if __name__ == "__main__":
     args.add_argument("--target_modules", nargs="+", default=["q_proj", "k_proj", "v_proj", "o_proj"])
     args.add_argument("--bias", type=str, default="none")
     args.add_argument("--task_type", type=str, default="CAUSAL_LM")
+    args.add_argument("--completion_only", action="store_true", help="loss alleen over het antwoord")
     args = args.parse_args()
 
     random.seed(args.seed)
@@ -168,7 +176,8 @@ if __name__ == "__main__":
     # Create the output directory
     os.makedirs(args.output_dir, exist_ok=True)
     
-    ft = FineTuning(device=args.device, model_name=args.model_name, use_bf16=args.use_bf16)
+    ft = FineTuning(device=args.device, model_name=args.model_name, use_bf16=args.use_bf16,
+                    completion_only=args.completion_only)
 
     ft.load_lora_config(r=args.r, lora_alpha=args.lora_alpha, lora_dropout=args.lora_dropout, target_modules=args.target_modules, bias=args.bias, task_type=args.task_type)
     ft.load_training_arguments(output_dir=args.output_dir, num_train_epochs=args.num_train_epochs, per_device_train_batch_size=args.per_device_train_batch_size, per_device_eval_batch_size=args.per_device_eval_batch_size, learning_rate=args.learning_rate, logging_steps=args.logging_steps, save_strategy=args.save_strategy, report_to=args.report_to, eval_steps=args.eval_steps, eval_strategy=args.eval_strategy, save_steps=args.save_steps)
