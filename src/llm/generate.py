@@ -9,7 +9,7 @@ from transformers import AutoTokenizer, AutoModelForCausalLM, set_seed
 from peft import PeftModel
 from tqdm import tqdm
 
-from src.llm.stance_prompt import INSTRUCTION, LABEL_TO_LETTER, parse_generated_string
+from src.llm.stance_prompt import PROMPTS, parse_generated_string
 
 class Generation:
     def __init__(self, model_name: str, device: str, 
@@ -183,6 +183,7 @@ if __name__ == "__main__":
     args.add_argument("--adapter_path", type=str, default=None)
     args.add_argument("--num_examples_per_class", type=int, default=1)
     args.add_argument("--batch_size", type=int, default=16)
+    args.add_argument("--prompt", type=str, default="letters", choices=list(PROMPTS))
     args = args.parse_args()
 
     random.seed(args.seed)
@@ -193,7 +194,7 @@ if __name__ == "__main__":
     
     original_model_name = args.model_name.split("-ft")[0]
 
-    instruction = INSTRUCTION
+    instruction = PROMPTS[args.prompt]["instruction"]
     if args.instruction_type == "few-shot":
         # We use 1 sampled instance from each class from the training set to create the few-shot examples
         examples_folds = {}
@@ -206,12 +207,14 @@ if __name__ == "__main__":
             gold_labels = [x[1] for x in examples]
             unique_labels = list(set(gold_labels))
             # Match instruction / user turn / fine-tuning: Answer: + letter A/B/C
-            map_label_to_letter = LABEL_TO_LETTER
+            map_label_to_letter = PROMPTS[args.prompt]["answers"]
             for l in unique_labels:
                 index_for_class = [i for i, x in enumerate(gold_labels) if x == l]   
                 chosen_index = random.sample(index_for_class, args.num_examples_per_class)
                 letter = map_label_to_letter[l]
-                examples_text += f"Input: {examples[chosen_index[0]][0]}\nAnswer: {letter}\n"
+                # tutorial gebruikte alleen chosen_index[0]; nu echt num_examples_per_class voorbeelden
+                for i in chosen_index:
+                    examples_text += f"Input: {examples[i][0]}\nAnswer: {letter}\n"
             
             examples_folds[fold] = instruction + examples_text
             print(examples_folds)
@@ -240,7 +243,7 @@ if __name__ == "__main__":
                 save_data_dict[fold][idx] = {
                     "sentence": sentence,
                     "generated_string": generated_string,
-                    "predicted_label": parse_generated_string(generated_string),
+                    "predicted_label": parse_generated_string(generated_string, args.prompt),
                     "label": label,
                 }
 
@@ -270,7 +273,7 @@ if __name__ == "__main__":
                 for i, generated_string in zip(batch_idxs, generated_strings):
                     save_data_dict[fold][i]["generated_string"] = generated_string
                     save_data_dict[fold][i]["predicted_label"] = parse_generated_string(
-                        generated_string
+                        generated_string, args.prompt
                     )
         
         #Save the predictions for fold
