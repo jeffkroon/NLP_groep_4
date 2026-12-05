@@ -1,10 +1,10 @@
 #!/bin/bash
 #SBATCH --job-name=zero-shot
-#SBATCH --time=00:30:00
-#SBATCH --partition=gpu_mig
+#SBATCH --time=00:20:00
+#SBATCH --partition=gpu_a100
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=9
+#SBATCH --cpus-per-task=18
 #SBATCH --gpus=1
 #SBATCH --output=logs/%x-%j.out
 
