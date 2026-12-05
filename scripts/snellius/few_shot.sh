@@ -1,10 +1,10 @@
 #!/bin/bash
 #SBATCH --job-name=few-shot
 #SBATCH --time=00:30:00
-#SBATCH --partition=gpu_a100
+#SBATCH --partition=gpu_mig
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=4
+#SBATCH --cpus-per-task=9
 #SBATCH --gpus=1
 #SBATCH --output=logs/%x-%j.out
 
