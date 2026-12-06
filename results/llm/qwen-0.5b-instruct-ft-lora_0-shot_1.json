@@ -1,0 +1,3146 @@
+{
+    "0": {
+        "sentence": "[feminist] Contrary to stereotype I see feminists all over social media championing causes that benefit men. #YesAllWomen #HeForShe",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "1": {
+        "sentence": "[atheism] If you shout \"Almighty #god!\" that's just two claims without proof.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "2": {
+        "sentence": "[hillary] Breaking News: #Hillary trades campaign bus for a broomstick.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "3": {
+        "sentence": "[climate] First listen, then conviction, next action - Dali Lama on #Glasto2015",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "4": {
+        "sentence": "[hillary] If I run for office this will be my original logo:          M   #libertynothillary  #HillNo #tcot #UniteBlue",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "5": {
+        "sentence": "[climate] When your wearing sweaters in the summer",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "6": {
+        "sentence": "[abortion] I think Marcus is slightly scared of my radical liberal side #feministally",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "7": {
+        "sentence": "[feminist] I've removed the term #feminist from by bio because racist, transphobic, white feminists have fucked it up for everyone.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "8": {
+        "sentence": "[hillary] You're a idiot if you vote for Hillary, her and Obama are The Epitome  of what's wrong with this country #Benghazi",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "9": {
+        "sentence": "[hillary] @user i love bernie because he ain't",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "10": {
+        "sentence": "[abortion] Lol it's no ones choice but the woman's when it comes to abortion. Men shouldn't even be able to vote on the issue.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "11": {
+        "sentence": "[feminist] 'Half victims, half accomplices, like everyone else' Simone De Beavoir",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "12": {
+        "sentence": "[abortion] Call me an #extremist, but I think #dismembering babies is wrong.youthgen",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "13": {
+        "sentence": "[feminist] @user my hat is seriously off to all those who made Beijing such a breakthrough. We don't say thank you enough! #womensrights",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "14": {
+        "sentence": "[hillary] The owner of Univisin, donated as much as $25 million to the Clinton Foundation, his wife sits on its board #Univision #Trump",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "15": {
+        "sentence": "[feminist] Sexism is power plus prejudice? So Anita is sexist by her own definition because of her new title in time #Anitasarkeesian",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "16": {
+        "sentence": "[feminist] RT VivienneDenue: bittergourd TheMarySue thank you! My game is going to knock your socks off! #femaleprotagonist #gamersunite #in...",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "17": {
+        "sentence": "[feminist] History is \"his story;\" we need \"her story\" too!",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "18": {
+        "sentence": "[hillary] Trump's inauguration speech (God Forbid)!!.....Me-me-me-me-China-me-me,\"did i mention me yet!?..where's my hairspray China",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "19": {
+        "sentence": "[hillary] @user Hillary's emails missing and incomplete? Who'd of thunk it??  JUST TRUST ME!!!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "20": {
+        "sentence": "[feminist] And people wonder why #feminists aren't taken seriously...  At least give me 1 every time I hear this, I'd be rich!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "21": {
+        "sentence": "[abortion] If being in a mother's womb isn't safe I guess neither are churches; specifically black ones #WhoIsBurningBlackChurches",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "22": {
+        "sentence": "[feminist] @user True, but it's in quotes, and I had to take the opportunity to promote",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "23": {
+        "sentence": "[abortion] #Humans have taken over the role of #God - #RachelDolezal #CaitlynJenner #SCOTUSMarriage",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "24": {
+        "sentence": "[abortion] @user I don't either. Why would you want to make people have kids? Esp when they're not prepared? Makes no sense.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "25": {
+        "sentence": "[climate] @user Weather patterns evolving very differently over the last few years..",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "26": {
+        "sentence": "[feminist] Anti feminism - because being a good person isn't for everybody.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "27": {
+        "sentence": "[hillary] @user Hillary pandering with her logo. #ClintonFoundationscandal #ClintonCash",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "28": {
+        "sentence": "[hillary] I'm really excited for 2016 after finding out the amount @user raised. We got this.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "29": {
+        "sentence": "[feminist] @user @user @user that is true I can't compete with you",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "30": {
+        "sentence": "[hillary] RT @user Hillary for the win",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "31": {
+        "sentence": "[hillary] @user   YAWNzzzzzzzzzzzzzz could keep the z's going for the full amt of Tweet characters but you get the point.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "32": {
+        "sentence": "[climate] .@solarimpulse I see this pick up on the rwy with the \"Follow me Andr\" sign... It should be the other way round !",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "33": {
+        "sentence": "[atheism] You are the strength of my life, Lord.",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "34": {
+        "sentence": "[atheism] Enough w/living off outdated guidelines, suppression, and insecurities. We're capable of making well informed decisions",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "35": {
+        "sentence": "[climate] This just in: Republican Primary Debates are down to topic of \"Who Wore It Better?\" #LoveWins #MarriageEquaility #Obamacare",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "36": {
+        "sentence": "[atheism] #Life is a STATION not a DESTINATION #islam",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "37": {
+        "sentence": "[feminist] So, I'm following @user lead & embracing the term #badfeminist. I'm too far from perfect and still learning.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "38": {
+        "sentence": "[atheism] Jesus wants you to love those that persecute you, not bring them violence. Love them as He loves you. #theword #truth #Love #Peace",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "39": {
+        "sentence": "[feminist] Just give me the attention you never gave anyone else. #ExtremeRules #NepalEarthquake #FreddieGray #RHOAReunion",
+        "generated_string": "(A) none / neutral",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "40": {
+        "sentence": "[climate] BREAKING: This just in, an ocean wave just broke an inch further on the beach than normal!",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "41": {
+        "sentence": "[hillary] I just want my dog to stop eating the trash",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "42": {
+        "sentence": "[atheism] Satan is busy, but GOD is in control #God #Spiritual #Motivation #Relax #NoWorries #Strength",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "43": {
+        "sentence": "[climate] Considering moving yo Antarctica as thats the only way I could possibly become more #chill",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "44": {
+        "sentence": "[climate] There is need for world economic powers to be true about climate change funding. The world needs action not empty rhetorics",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "45": {
+        "sentence": "[atheism] True community is being able to disagree and still love one another. #roadtolife",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "46": {
+        "sentence": "[climate] It's so unfortunate that the systematic destruction of our planet is merely seen to some as a political issue.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "47": {
+        "sentence": "[hillary] @user  #freedom_justice_equality_education for innovation and development to make #happy_life i Utopia",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "48": {
+        "sentence": "[hillary] Getting another @user bumper sticker because #LoveWins and 2 just wasn't enough",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "49": {
+        "sentence": "[abortion] @user #Americans have the right to #life #liberty and the #pursuitofhappiness, so why dont #unborn Americans?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "50": {
+        "sentence": "[climate] @user :  change from #drivable to #walkable = #1 benefit 4 #APANE2015",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "51": {
+        "sentence": "[hillary] @user Thanks for the follow! #TheHRCSuperVols for",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "52": {
+        "sentence": "[feminist] The basic principle of the universe is INFORMATION. Literally everything is information in one form or another. #antifeminism",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "53": {
+        "sentence": "[feminist] RT EmilAaslund: Dear third wave feminists: I hate you, not women. Get your definitions straight. #GamerGate #slipperyslope #NotYo...",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "54": {
+        "sentence": "[feminist] @user amazing show in Leicester tonight, best comedy show I've ever seen, incredible! #upgradeyourself",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "55": {
+        "sentence": "[feminist] Shut up and go back to the kitchen bitch",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "56": {
+        "sentence": "[feminist] .@cooImemegirl @user Women don't understand men's plight and so shouldn't force men into fatherhood w/o consent.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "57": {
+        "sentence": "[atheism] It was great to meet the staff from @user to better understand their roles and how they can help local groups #BHA2015",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "58": {
+        "sentence": "[hillary] I bet Leslie Knope would be so happy about",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "59": {
+        "sentence": "[hillary] @user R U desperate or what? 3rd Hillary tweet on my timeline 2day. NOT gonna vote 4 U!",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "60": {
+        "sentence": "[hillary] @user I agree with her previous stance; and I'm sure she still believes in what was said before.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "61": {
+        "sentence": "[feminist] If you wanna stay home and raise a family, that's cool. But that's your choice and nobody else's.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "62": {
+        "sentence": "[abortion] @user I don't confuse \"right to life\" with 'right-to-use-someone's-body-without-consent'. Do you? #rapeculture",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "63": {
+        "sentence": "[feminist] Me (in jest): It's a man's world, y'know. Kaitlyn: I'll blow up the world then.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "64": {
+        "sentence": "[hillary] Yes HRC subject 2 dbl standard Smh Come on @user @user U Knew @user Donations Would b Scrutinized; Spun!",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "65": {
+        "sentence": "[feminist] Feminists are so stupid they think they're the only ones who can have freedom of speech Lmaooo",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "66": {
+        "sentence": "[feminist] How can you be female and not be a feminist? Like do you not care about your rights as a women or what?",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "67": {
+        "sentence": "[atheism] You will never control yourself until you confront self as a problem.-Pastor Merritt #Christian #Church",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "68": {
+        "sentence": "[atheism] Come out of every circle of limitation and affliction in Jesus' Name. #solutionnight #goodthing",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "69": {
+        "sentence": "[atheism] My heart and prayers go out to the city of Baltimore. I can only hope for clarity and resolution for the people of that city.",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "70": {
+        "sentence": "[atheism] Never get so busy making a living that you forget to make a life. #Life",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "71": {
+        "sentence": "[feminist] Thought that goes through my mind on a regular basis: would you have said that to me if I was a man?",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "72": {
+        "sentence": "[abortion] Abortion has nothing to do with feminism. Its about the BABYS body, not yours.isright",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "73": {
+        "sentence": "[abortion] The causes & circumstances of pregnancies vary, but one thing is unwavering: a human with a right to life. #ProLifeYouth",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "74": {
+        "sentence": "[atheism] Don't wait. The time will never be just right. #thoughtoftheday #JUSTDOIT",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "75": {
+        "sentence": "[feminist] Shhhh! @user can't you see @user is bragging? Even feminists have the right to be bitches... #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "76": {
+        "sentence": "[climate] RT @user One of the most brilliant BS stories created by man to subjugate others:  #LeftistLiesIsBS",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "77": {
+        "sentence": "[feminist] We live in a world where you're either a bitch or a doormat",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "78": {
+        "sentence": "[abortion] @user @user @user @user           /gags Dat face.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "79": {
+        "sentence": "[feminist] Petition for journalists to stop using \"man up\" when they mean \"demonstrate resilience and mental toughness",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "80": {
+        "sentence": "[hillary] @user Your treatment of the press, Amb Stevens' fam, and the intel of the American ppl is enough to send you to jail",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "81": {
+        "sentence": "[feminist] Always a delight to see chest-drumming alpha males hiss and scuttle backwards up the wall when a feminist enters the room. #manly",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "82": {
+        "sentence": "[climate] Last time I checked, Al Gore is a politician, not a scientist.. #WCS15",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "83": {
+        "sentence": "[abortion] I can't stand people who are pro life because they had a stillborn or loss....",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "84": {
+        "sentence": "[abortion] Why would a mother advice her daughter to abort?? Shame, responsibility, but truly is that the best advice?? #ItsNotOnItsNotSafe",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "85": {
+        "sentence": "[hillary] This is not her first time at the rodeo!  @user doesn't care who likes her or not This woman is on a mission #Tough",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "86": {
+        "sentence": "[atheism] RT @user Faithfulness actually means 'full of faith'. Beyond service and commitment, your heart shld be full of faith. #RWAtl",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "87": {
+        "sentence": "[hillary] Save an intern.... Keep Bill & Hillary out of the White House.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "88": {
+        "sentence": "[atheism] Faith is being in the impossibilities that we don't believe will happen",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "89": {
+        "sentence": "[hillary] My vote is definitely for Hillary. I don't want Bush's dumb ass. Don't want Trump either.  #HillaryClinton",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "90": {
+        "sentence": "[hillary] @user @user Cruz needs to autograph bomb",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "91": {
+        "sentence": "[atheism] Any man-made ideology will always be flawed due to Man's limitations and biases. #MuslimsSalvageYourselves",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "92": {
+        "sentence": "[hillary] If a man demanded staff to get him an ice tea he'd be called a sexists elitist pig.. Oink oink #Hillary",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "93": {
+        "sentence": "[atheism] True faith is belief in the reality of absolute values. ~ William Ralph Inge",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "94": {
+        "sentence": "[abortion] everyone should have the right to make their own reproductive choices & recieve safe medical treatment without stigma.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "95": {
+        "sentence": "[atheism] .@dhiggins63 True, your #god, a fiction, is incapable of killing anything. /@PvtFraser",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "96": {
+        "sentence": "[atheism] RT @user The man of God is humble in spirit; he retains honor -Prov. 29:23",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "97": {
+        "sentence": "[atheism] The dominance of #Islam becomes evident when a smartphone types #Ramayana as #Ramadan. Allah hu Akbar!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "98": {
+        "sentence": "[hillary] Students of #BaylorUniversity are y'all ready for #MarcoRubio in #2016 #BU #Baylor #Bears #BaylorBears #NewAmericanCentury #GOP",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "99": {
+        "sentence": "[abortion] I refuse to let people like you shame and insult women for accessing healthcare. Sorry. Just no.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "100": {
+        "sentence": "[feminist] I don't buy a dress that I can't completely zip up and fasten on my own.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "101": {
+        "sentence": "[abortion] That's like being into cannibalism but against abortion.comparing being against eggs but loving chicken. #cannibalism #analogy",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "102": {
+        "sentence": "[feminist] Why do feminists hate @user so much? Because she's one thing none of them are:  Beautiful.  #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "103": {
+        "sentence": "[climate] Thank you to all our 300 followers, helping us to raise awareness of #HumanRights #SOSEurope #prisonersofconscience #torture",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "104": {
+        "sentence": "[hillary] Technically, a president with raging hormones could refer to estrogen, testosterone or anabolic steroids #IBlamePublicSchools",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "105": {
+        "sentence": "[feminist] If we have equality women wouldn't be expected to submit to the \"traditions\" of marriage. #genderequality",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "106": {
+        "sentence": "[feminist] The lack intellectual integrity in a group of Atheists is easy to spot: just count their \"FeministAtheists\" #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "107": {
+        "sentence": "[feminist] @user Young man, stop wearing your sister's clothes and makeup. You look ridiculous. #SpankAFeminist",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "108": {
+        "sentence": "[abortion] The day that love will truly win is the day that the injustice known as abortion is abolished. #AllLivesMatter",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "109": {
+        "sentence": "[feminist] Feminism is not just about women; it's about letting all people lead fuller lives ~ @user #life",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "110": {
+        "sentence": "[hillary] @user I love a good sale. Money well spent. 2 birds with 1stone. #LoveWins",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "111": {
+        "sentence": "[abortion] RT @user Who's yer man in the #dail talking about bullying? The only bullying was Fine Gael bullying their own members!",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "112": {
+        "sentence": "[abortion] @user Like i said you are weak. We are strong!   #Christian  #WeWillOvercome",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "113": {
+        "sentence": "[atheism] Therefore confess your sins to each other and pray for each other so that you may be healed. James 5:16 #men #accountability #god",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "114": {
+        "sentence": "[climate] SA has played an instrumental role in rallying other BASIC countries to strengthen South-South cooperation on matters around",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "115": {
+        "sentence": "[atheism] Graveyards owned by the local authority are available to people of all religions or none.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "116": {
+        "sentence": "[feminist] ...OR SLOW DOWN YOUR CALL TO YELL AT ME WHILE I WAIT FOR THE BUS!!! #WHATTHEACTUALFUCK",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "117": {
+        "sentence": "[atheism] It looks like very soon homosexuality will only be illegal in Islamic states.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "118": {
+        "sentence": "[feminist] #feminists gave women the right to vote. #feministsareliars Nevermind 2/3 of men that voted to give them that right.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "119": {
+        "sentence": "[feminist] i wish people would understand that true feminists want equality for everyone (even men) not just girls .",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "120": {
+        "sentence": "[atheism] Alot of angry people in this world.  Peace to all. #love",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "121": {
+        "sentence": "[feminist] I need feminism because broken idealogies need defending just as much as functioning ones. #cryingalready #DeathNote",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "122": {
+        "sentence": "[feminist] @user The Mito Eve model does not explicit prove 1 ancestor, it narrows down similarities to a matter of a degree...",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "123": {
+        "sentence": "[abortion] Spent the WHOLE day on my highlight film from my Israel trip...I'll post the link and Instagram the link to it  #ballislife",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "124": {
+        "sentence": "[hillary] If you need me I'll be screaming like a little baby from now until about ten minutes after @user arrives in #PTown.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "125": {
+        "sentence": "[hillary] HER NAME IS RIO AND SHE DANCES IN THE SANAAAAAND!!! WHOOOO!! #tcOT",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "126": {
+        "sentence": "[abortion] RT @user The single most important factor for women's advancement in society is our ability to control our fertility.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "127": {
+        "sentence": "[hillary] Hillary can't use a fucking fax machine but you idiots are going to vote for her to be President?",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "128": {
+        "sentence": "[climate] @user @user excellent speech! Well done. showed ur video to Birdie,she is ready to be part of the change. #rise",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "129": {
+        "sentence": "[abortion] Up at this ridiculous hour to #protectthezone.  #Alabama",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "130": {
+        "sentence": "[abortion] Just laid down the law on abortion in my bioethics class. #Catholic",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "131": {
+        "sentence": "[feminist] @user love how it doesn't distract female teachers",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "132": {
+        "sentence": "[atheism] 1 Corinthians 13:13 \"So now faith, hope, and love abide, these three;  but the greatest of these is love.\" #God #Love #Hope #Bible",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "133": {
+        "sentence": "[atheism] I Appreciate almighty God for waking me up diz beautiful day + giving me brilliant ideas to grow my #Hustle",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "134": {
+        "sentence": "[atheism] #Ibrahim Orders Not to Play #Suprabatha Loud #KukkeSubramanya Temple, how come he has not ordered any mosques keep thr rant Quite!!",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "135": {
+        "sentence": "[feminist] Pope Francis: Christians should support equal pay for equal work #popefrancis #worldnews #society #women",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "136": {
+        "sentence": "[hillary] @user IM HIGH ON HASHTAGS RIGHT NOW I CANT HELP MYSELF #mypresident",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "137": {
+        "sentence": "[hillary] @user was that \"awkwardness\" or \"awfulness\"? I think the latter",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "138": {
+        "sentence": "[abortion] SCOTUS has caused more repression and racism in this nation that any other group of people in America. #DredScott #Marriage",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "139": {
+        "sentence": "[atheism] I don't want the Government spying on me, I want God doing that. #bible #god #tcot #p2",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "140": {
+        "sentence": "[feminist] I think it's okay for a woman to take a mans name if she wants to. #genderequality",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "141": {
+        "sentence": "[atheism] Ha ha ha ha Varun Gandhi is great grand son of Nehru. You love his 'Hindu' Brahmin ancestry. Don't you. ;-) Chameleon! @user",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "142": {
+        "sentence": "[abortion] RT @user \"A nation that kills its own children has no future.(On Abortion) ~Bl. John Paul II",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "143": {
+        "sentence": "[atheism] Religion causes an arrested social development, which stopped having any sense centuries ago",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "144": {
+        "sentence": "[atheism] What credit rating would you give a debtor who won't pay back unless you are dead?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "145": {
+        "sentence": "[hillary] @user loving the new colorful profile pic! #loveit",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "146": {
+        "sentence": "[atheism] God wouldn't invest His anointing in your life if he wasn't going to bless you. #GOTFAITH #SAYYES",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "147": {
+        "sentence": "[atheism] We're equal to men, and this makes us morally superior to them #fuckfeminism #EqualityForAll",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "148": {
+        "sentence": "[feminist] .@cooImemegirl Feminists believe mothers should have a say over the father's body, his job, and his money.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "149": {
+        "sentence": "[feminist] I am obsessed with becoming a woman comfortable in her skin.  Sandra Cisneros #latinx #woc",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "150": {
+        "sentence": "[feminist] @user its cool I got the greenlight I'm back on ur side",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "151": {
+        "sentence": "[feminist] The mentality of #GamerGate is,   \"HEY! OUR Feminists are suuuuper stable! BTW don't agitate them with any criticism\"",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "152": {
+        "sentence": "[abortion] @user That lady needs help, mental illness is a serious issue.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "153": {
+        "sentence": "[climate] President Tong tells story of vulnerability & resilience of #Kiribati, #Maldives & other low-lying states & SIDS #Action2015",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "154": {
+        "sentence": "[feminist] Want revenge for being a slut?  Cry rape.  Then lie to the world and carry a mattress with you.  #rape #UglyFeminist",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "155": {
+        "sentence": "[atheism] Defend me from those who rise up against me -Ps. 59:1",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "156": {
+        "sentence": "[abortion] We are the #prolifegen and we will abolish abortion in our lifetime! #prolifefuture #tcot",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "157": {
+        "sentence": "[atheism] Beware of the prosperity doctrines of greed and vanity! #deception #Greed #vanity #truth #wisdom",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "158": {
+        "sentence": "[atheism] Both gods and religion where made up by some folks in antiquity to help explain things.  #freethinker",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "159": {
+        "sentence": "[abortion] What about the equal rights of unborn humans in which about 1% could grow up to be LGBT? @user #LoveWins",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "160": {
+        "sentence": "[hillary] over the river and through the woods, and UP WITH HILL WE GO! Yass #HillaryClinton  #Hillary",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "161": {
+        "sentence": "[atheism] Religions stopped being credible the minute the first dinosaur fossil was found.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "162": {
+        "sentence": "[feminist] Feminists saying they are \"atheists/skeptics\" is quite a contradiction as they worship their own vulva.   #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "163": {
+        "sentence": "[hillary] #INeedMeninist because @user is running for president...do I need to say more?",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "164": {
+        "sentence": "[feminist] Last week a man made a U turn and drove the wrong way on a one way street to tell me about my body.  #catcalling #streetharassment",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "165": {
+        "sentence": "[hillary] @user @user now i can live in peace",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "166": {
+        "sentence": "[abortion] They made same sex marriage legal but they won't make abortion illegal. What is wrong with this world?  #adamandevenotadamandsteve",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "167": {
+        "sentence": "[abortion] Good reminder that over 57 million children have never been granted the opportunity to share the air we breath. #Equality",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "168": {
+        "sentence": "[abortion] What a great day to argue the benefits of making abortion legal",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "169": {
+        "sentence": "[hillary] @user those of us that also have a brain will be voting against Hillary...",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "170": {
+        "sentence": "[hillary] My how times have changed: @user has focused his attacks on @user not @user",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "171": {
+        "sentence": "[atheism] RT @user Lord, let me prosper like Abraham -Gen. 24:35",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "172": {
+        "sentence": "[atheism] One don't have to kill the old ones for a newly born !   #Life #Humanity",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "173": {
+        "sentence": "[climate] @user He Is psychic 2  Huh",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "174": {
+        "sentence": "[atheism] #India urges its wealthy temples to bolster the economy with #gold #worldnews #economics #commodities",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "175": {
+        "sentence": "[hillary] Hillary will get past the primaries cause Dem voters don't think she can do any wrong. But she will be beat in November",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "176": {
+        "sentence": "[atheism] @user What is more likely to be real; Bigfoot, Loch Ness Monster or God ?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "177": {
+        "sentence": "[abortion] @user Any pregnancy can turn deadly at any time, without warning. I can't force that on someone.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "178": {
+        "sentence": "[feminist] I do not wish for #Women to have power over #Men but over themselves. #Milan #KnockKnock #PAK_Army #PTIFamily",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "179": {
+        "sentence": "[abortion] Another SCOTUS decision I do not agree with. It's time to do away with the death penalty all together.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "180": {
+        "sentence": "[feminist] @user  Proud to say I don't listen to fat crossed eyed MJ",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "181": {
+        "sentence": "[hillary] @user #HappeningNow optics problem? No the real Hillary Clinton has stood up #ClintonCash #IaVotes",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "182": {
+        "sentence": "[abortion] @user Pray?? You want me to PRAY that abortions and dangerous facilities remain unchecked?? #facepalm",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "183": {
+        "sentence": "[feminist] @user she lied you idiot, it's a fact & the reason that you won't acknowledge those facts is also the reason why",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "184": {
+        "sentence": "[abortion] Just remember, there is a living family out there just waiting to #adopt your aborted baby.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "185": {
+        "sentence": "[atheism] Before any African American goes to church, they should realize that their make believe god supported their slavery.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "186": {
+        "sentence": "[abortion] Pro-choice is pro-murder couched in liberal rhetoric.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "187": {
+        "sentence": "[feminist] Feminism is built on hatred. Nothing to do with equality or any other humanitarian grounds #Don'tMancriminate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "188": {
+        "sentence": "[feminist] RT @user Wonder what it'd be like to wear a dress and NOT be sexually harassed for it.  #YesAllWomen",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "189": {
+        "sentence": "[atheism] RT @user Lord, bless my latter end more than my beginning -Job 42:12",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "190": {
+        "sentence": "[feminist] @user let's be pretty and put our tits on full display and then get pissed when people look. #logic #wtf",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "191": {
+        "sentence": "[hillary] @user u get me that book yea?",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "192": {
+        "sentence": "[abortion] The only solution I see against the #POTUS #SCOTUS #Tyranny is #ArticleV #FederalistPapers #SCOTUScare #GayMarriage #wtf",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "193": {
+        "sentence": "[hillary] Folks, this is what happens when Liberals are in control! All hell breaks loose! Had enough yet?",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "194": {
+        "sentence": "[abortion] Excellent 'speed-dating' #ethics discussion today in Yr9 class #morality",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "195": {
+        "sentence": "[hillary] @user That should have been done BEFORE she got rid of it!!! #NoHillary2016",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "196": {
+        "sentence": "[climate] ' taking a stand to preserve traditional sea levels'",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "197": {
+        "sentence": "[climate] RT @user RT @user #ClimateFact India may stand to lose 1.8% of its annual GDP by 2050 due to",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "198": {
+        "sentence": "[atheism] Thou shalt not boil a kid in its mother's milkExodus23:19  Thank god I'm an atheist! #FUNDAMENTIA #BibleVerses #god #christianity",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "199": {
+        "sentence": "[abortion] RT @user @user try joining the millions of slaughtered unborn CHILDREN robbed of their right to choose. #cdnpoli",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "200": {
+        "sentence": "[atheism] I bought the world and sold my heart, You traded heaven to have me again.",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "201": {
+        "sentence": "[feminist] Watch out, the feminists' next move will probably be demanding pay for the First Lady.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "202": {
+        "sentence": "[abortion] If you believe in its power; then pray. #Nepal #Baltimore #ISIS #Kenya #GenderChange #Injustice #Slavery #Racism #MiddleEast",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "203": {
+        "sentence": "[hillary] @user @user we need to re-establish a #global system dominated by love and affection have #moral_humane RT",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "204": {
+        "sentence": "[climate] Questions about the @user report?  #asklancet tweet chat happening now! #actonclimate #ClimateHealth",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "205": {
+        "sentence": "[feminist] @user @user @user @user Mind your own business, cunt.     Did the batteries in your BOB die?",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "206": {
+        "sentence": "[hillary] Would you wanna be in a long term relationship with some bitch that hides her emails, & lies to your face? Then #Dontvote",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "207": {
+        "sentence": "[hillary] @user Afterall, they're just a poor black family trying to pay the bills!  @user #WhyImNotVotingForHillary #TCOT",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "208": {
+        "sentence": "[abortion] And do not kill ur children for fear of poverty. We provide for them & for u. Indeed, their killing is ever a great sin. #Quran",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "209": {
+        "sentence": "[atheism] Evidence-based thought just works out better than superstition-based thought.   #freethinker",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "210": {
+        "sentence": "[climate] And Onan cast his CO2 into the atmosphere and committed the sin of emission #bible",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "211": {
+        "sentence": "[abortion] do you spend more in cares to animals than in charity? #LaudatoSi",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "212": {
+        "sentence": "[atheism] #Life Is The Question, #Islam Is The Answe #islam #allah #quran",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "213": {
+        "sentence": "[hillary] I hate Hillary Clinton and Obama, please go die together  thrown into the ocean get ripped into prices by sharks.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "214": {
+        "sentence": "[feminist] @user @user @user @user @user @user @user @user That's right. All sex is rape.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "215": {
+        "sentence": "[abortion] So ready for my abortion debate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "216": {
+        "sentence": "[hillary] I've made my decision, to the shock of no one probably, who I'm supporting",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "217": {
+        "sentence": "[abortion] HOW COULD I DIE BEFORE EVEN I BORN,TO YOU I AM JUST TINY LITTLE THING THAT DOESN'T MATTER",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "218": {
+        "sentence": "[atheism] Any sane person who advocates positive change in the world would be against religion. It's easy to see the damage it does.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "219": {
+        "sentence": "[hillary] Hillary is our best choice if we truly want to continue being a progressive nation. #Ohio",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "220": {
+        "sentence": "[feminist] So now I'm sexist for saying that if a women can't deal with a bad joke she's going to suffer when it comes to adv maths",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "221": {
+        "sentence": "[climate] The default scientific position is skepticism. #tcot",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "222": {
+        "sentence": "[abortion] I refuse to stop praying for an end to abortion.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "223": {
+        "sentence": "[hillary] I guarantee Hillary could care less about black rights.  If Obama did, blacks wouldn't be in the same predicament still.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "224": {
+        "sentence": "[hillary] Chipotle employees shouldn't complain Hillary left nothing in the tip jar. They're lucky she didn't dip in and help herself",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "225": {
+        "sentence": "[feminist] Thanks to the work of people like @user they are not only helping women but helping the whole of society",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "226": {
+        "sentence": "[atheism] RT @user A belief in a cruel god makes a cruel man. ~ Thomas Paine  #Christianity #Islam #SacrilegeSu...",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "227": {
+        "sentence": "[feminist] #narcissism another character trait of most #feminist convenience",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "228": {
+        "sentence": "[feminist] A quote from mother about being a woman: \"We really got it shit didn't we?\" Aye. Bring on fourth wave feminism! #4thwavefeminism",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "229": {
+        "sentence": "[atheism] I think Jesus said it best when He said, \"Don't cum in me Peter.\"   #bible",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "230": {
+        "sentence": "[atheism] Weeping may endure for a night but JOY comes in the morning. You may be going through a midnight hour-but morning is coming! #God",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "231": {
+        "sentence": "[atheism] The best of you are those who best treat their women. And I am the best of people to my women.\" Prophet Mohammad (PBUH #islam",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "232": {
+        "sentence": "[feminist] @user @user nah abi gonna get married to a rich white guy and gonna give me half of the money when they're divorced",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "233": {
+        "sentence": "[abortion] Had a great meeting today with two guys who I know are reading this tweet... Welcome to the team! Excited to expand Team Sobhy!!",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "234": {
+        "sentence": "[climate] Being an engaged mom, means voting 4 the climate 2. Supporting only candidates who have a plan 2  act on #playin4climate",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "235": {
+        "sentence": "[atheism] @user There is no such word as impossible if you are walking with the King of Glory.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "236": {
+        "sentence": "[feminist] I have seen feminists disagree by saying \"shut up.\" Aside from simple manners, this treatment of others is befuddling. ~ @user",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "237": {
+        "sentence": "[hillary] @user and the sheeple will still vote for her",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "238": {
+        "sentence": "[feminist] Wow @user  you are beautiful even make up free! #girlpower",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "239": {
+        "sentence": "[climate] Wish everyone wasn't so pale this season #suntan #babyoil #TheBachelorette",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "240": {
+        "sentence": "[hillary] Gov. Chafee, why are you trying to make fetch happen. It's not going to happen.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "241": {
+        "sentence": "[hillary] @user @user > With continued #Obama's & @user Admin policymaking, #USA will become #Greece! #WakeUpAmerica #NJ",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "242": {
+        "sentence": "[hillary] Everything Hillary touches ends up being a scam, a lie, a cover-up, or a failure. William L. Just who we want as president.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "243": {
+        "sentence": "[abortion] @user only if u want me to smash ur head through a solid wall made of steel each time u say it then shore honay #urchoice",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "244": {
+        "sentence": "[abortion] @user thank you for the way you beautifully communicate the pro-life message. You all consistently blow me away.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "245": {
+        "sentence": "[hillary] @user Obamacare stays and the Confederate flag goes. You guys have had quite the shitty week, haven't you?",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "246": {
+        "sentence": "[climate] At the UN with crew now :) @user",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "247": {
+        "sentence": "[atheism] @user @user If hell existed, Bush would be first in line, \"Christian\" or not. Morality transcends religion.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "248": {
+        "sentence": "[feminist] @user though I'm not a girl so maybe I'm not  qualified to comment on women's issues, according to",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "249": {
+        "sentence": "[abortion] @user -there should be a \"stigma\" to butchering pre-born children - its a horrendous crime against humanity.  #murder",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "250": {
+        "sentence": "[abortion] It's a free country. Freedom includes freedom of choice.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "251": {
+        "sentence": "[abortion] Today I am grateful to have the right to control my body without govt influence. #antichoice leaders want to stop this. #abvote",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "252": {
+        "sentence": "[feminist] It's hard being a woman, constantly annoyed by things that don't really matter on the grand scheme of things. Wish I was a man",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "253": {
+        "sentence": "[abortion] . . . abortion is not self-defense, shooting the rapist is Kittington #PJNET #TCOT",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "254": {
+        "sentence": "[feminist] #MagicMikeXXL is the most feminist movie I have seen since #MadMax. Good work!",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "255": {
+        "sentence": "[hillary] You know emailgate must be going nowhere when Fox News are hashing out the Bosnia 'sniper fire' story again.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "256": {
+        "sentence": "[climate] The carbon clock is ticking @user #SurplusGas #carbon #gas",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "257": {
+        "sentence": "[feminist] @user oh the irony of a radfem accusing others of low self-esteem. #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "258": {
+        "sentence": "[climate] What a great week for social issues #SCOTUS Now, let's get to work on #environment and",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "259": {
+        "sentence": "[abortion] It is not progressive to try to resolve problems by eliminating a human life. - #PopeFrancis",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "260": {
+        "sentence": "[abortion] We all are sinners, but what right do humans have to kill another human being? Is that what God wanted us to do? #SCL #thoughts",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "261": {
+        "sentence": "[hillary] Night, sleep tight, don't let Hillary bite. says @user   \"Nightmares\" is all I say.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "262": {
+        "sentence": "[feminist] What a real #Patriarchy and #RapeCulture looks like. #BeingFemaleInNigeria  #pjnet #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "263": {
+        "sentence": "[climate] The last thing #Australia or the world needs are 2 more vast earth destroying #coal mines! Let's get real and fight  #auspol",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "264": {
+        "sentence": "[climate] Climate change is a solvable problem but we need to start today. #HHDL80",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "265": {
+        "sentence": "[hillary] @user The guy w/ the #Benghazi sign has guts Loveit #NoHillary2016",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "266": {
+        "sentence": "[feminist] I nailed another black feminist. I banged her so hard that she shit. My wife ended up cleaning up the shit too. #BaltimoreRiots",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "267": {
+        "sentence": "[feminist] I can't believe some of the reasons people say they need feminism. I need my dog for half of the same reasons.  #antifeminist",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "268": {
+        "sentence": "[feminist] Women don't make 75% less than men for the same job. Women, on average, make less then men. Look it up feminazis. #EqualPayDay",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "269": {
+        "sentence": "[abortion] I wonder if America will like focus on real issues now #starvingchildren #abuse #nationaldebt #terrorism",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "270": {
+        "sentence": "[climate] Great to hear @user @user remind us #diversity needed for best #innovation #ESS15 #americaknowshow",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "271": {
+        "sentence": "[hillary] @user That woman is so corrupt she can't even have a truthful thought.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "272": {
+        "sentence": "[hillary] I am having a really tough time seeing any leaders running for POTUS, quess I will have to wait and see what happens.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "273": {
+        "sentence": "[climate] If it doesn't warm up soon @user I want my money back on the panels for misselling. #45Minutes #dodgydata #Drtker",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "274": {
+        "sentence": "[hillary] Saw a bit of @user 's speech & I was proud to hear her plans for policy improvements in our justice system. Thanks!",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "275": {
+        "sentence": "[hillary] Great to see my mentor @user at #DCinSD. And she's right we have the most qualified candidate ever running for POTUS.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "276": {
+        "sentence": "[abortion] @user When we #PrayTheRosary lest we forget to #Prayforpersecutedchurch #PrayForIsrael #PrayForUkraine",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "277": {
+        "sentence": "[atheism] I have been crucified with Christ & I no longer live, but Christ lives in me. -Galatians 2:20 #HolyBible #TeamJesus",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "278": {
+        "sentence": "[feminist] If feminists are ugly then what are the people calling them ugly must be vile",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "279": {
+        "sentence": "[abortion] Coming from a female that was taken away the ability to have children. I still believe women should have the ability to choose.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "280": {
+        "sentence": "[climate] So #Christian s...  Without beaches what is your God going to make sand people out of?  #RisingSeaLevel",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "281": {
+        "sentence": "[feminist] I believe that every women should have their own rights!!",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "282": {
+        "sentence": "[atheism] RT @user Thank you lord for such a beautiful Sunday :) truly blessed. #Blessed #church #me #jeremysumpter #Love #HAPPINES...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "283": {
+        "sentence": "[atheism] @user @user May be @user is suggesting to @user that the best way 2 fight #Lalitgate is to advocate",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "284": {
+        "sentence": "[hillary] @user Love it. It happens in my world too!",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "285": {
+        "sentence": "[hillary] @user Women are not a demographic, we are at least 50% of the nation. So a woman is no more symbolic than a man",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "286": {
+        "sentence": "[hillary] #BernieSanders is running for president, don't the #democrats already have one really old guy running??",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "287": {
+        "sentence": "[abortion] Roe v Wade prevented the biggest crime spree predicted in U.S. history. The guns were there; the criminals weren't. #gunsense",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "288": {
+        "sentence": "[abortion] .@DRUDGE_REPORT not sure I agree with her decision but, it is her decision.I wonder how many of the critics would support abortion?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "289": {
+        "sentence": "[hillary] Although I certainly have disagreements, after reading about @user I much rather have him than @user",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "290": {
+        "sentence": "[hillary] We can't expect change if we continue to vote for the same people. You have to take a chance 4yrs is not that long #Bernie2016",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "291": {
+        "sentence": "[hillary] @user  I love how you pay more attention to the democratic candidate than you own republican candidates #KnowTheEnemy",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "292": {
+        "sentence": "[feminist] @user u have no reason to need feminism in the 1st world.u are equal. Stop trying to make a case for victimhood.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "293": {
+        "sentence": "[feminist] Pushing misinformation about #wagegap is the new anti vaccination.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "294": {
+        "sentence": "[atheism] Bigoted much? Rt>@RockyMtsunshine no doubt you were there in your pink tights and matching feathers and saw the whole non-thing?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "295": {
+        "sentence": "[abortion] @user forcing women to change their body's normal function is the epitome of controlling women.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "296": {
+        "sentence": "[atheism] If the #purpose of life is to become wealthy, there would be no purpose after becoming wealthy #islam",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "297": {
+        "sentence": "[feminist] @user Most feminists don't know what they are fighting for?! Most ego maniac's who want they're 15 minutes of fame. #c4news",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "298": {
+        "sentence": "[hillary] @user @user @user @user @user @user @user That's right!",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "299": {
+        "sentence": "[abortion] If you planted a garden you don't pull out the plants before they have a chance to bear fruit.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "300": {
+        "sentence": "[feminist] Feminists like you are like religious people who CANNOT understand why Atheists reject their nonsense @user",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "301": {
+        "sentence": "[hillary] Kind of scares me that there are still thousands of emails that have not been released from Hillary's private emails.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "302": {
+        "sentence": "[abortion] ALSO what the fuck gives a man the right to tell a woman what to do with her body? If she wants to get an abortion so be it Texas.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "303": {
+        "sentence": "[atheism] Ali Al Amin #Lebanon Shia' it Leader: from 70s we rejected #Iran regime's conduct W",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "304": {
+        "sentence": "[abortion] @user if every child matters regardless of skin color? why do we as a nation continuously keep aborting them? #AllLivesMatter",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "305": {
+        "sentence": "[hillary] Thanks @user for amazing noms for canvassing #FITN",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "306": {
+        "sentence": "[hillary] Use your brain, keep Hillary out of the White House.Clinton2016",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "307": {
+        "sentence": "[feminist] Women are not going to be equal outside the home until men are equal in it-- Gloria Steinem  #women #men",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "308": {
+        "sentence": "[abortion] @user Yup. The women in the womb are as precious as those who are outside of it. #ProLifeYouth #AllLivesMatter",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "309": {
+        "sentence": "[hillary] I am just full of myself tonight  #tofunny #funny #funnier #hilarious #HilaryDuff #QuotesOfTheDay #quotestoliveby #quotes",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "310": {
+        "sentence": "[climate] Scorching summers for UK by end of the century! Thank Rocks I won't be here to suffer them! :-)",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "311": {
+        "sentence": "[hillary] @user @user @user  Thank you so much for FAVs and RTs!!! #WakeUpAmerica",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "312": {
+        "sentence": "[atheism] For the sake of Your name, O LORD, revive me. In Your righteousness bring my soul out of trouble Ps 143:11 #revival",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "313": {
+        "sentence": "[hillary] @user said #AllLivesMatter just like she said marriage was between a man and a woman! Giver her a few more years",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "314": {
+        "sentence": "[abortion] RT @user Consenting to sex is not consenting to being pregnant!!! Like!!! No!!!!",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "315": {
+        "sentence": "[atheism] Remove the bitterness from my heart, Lord. Amen.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "316": {
+        "sentence": "[abortion] @user 100,000 (estimated) ozzie abortions of vulnerable, unwanted \"unlife\"  right there. Value & Respect life. #deathpenalty",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "317": {
+        "sentence": "[abortion] RT @user #DebbieWashermanSchultz the woman has a voice the doctor has a voice. Who speaks for the baby? I'm just askin.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "318": {
+        "sentence": "[climate] Australia...your turn to watch Obama & Attenborough @user",
+        "generated_string": "(C)",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "319": {
+        "sentence": "[atheism] I hope no one is hurt. #WhoIsBurningBlackChurches #EndRacism #LoveWins",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "320": {
+        "sentence": "[feminist] One time I said girls don't like being called sluts to a guy and he said \"you can't speak for everyone",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "321": {
+        "sentence": "[feminist] This feminist supports gender equality because some people believe a woman's value lies in her physical beauty.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "322": {
+        "sentence": "[hillary] @user gee,  what a busy schedule she had.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "323": {
+        "sentence": "[hillary] Go watch America: Imagine A World Without Her. It'll make you realize how lucky we are to live in the best country on Earth",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "324": {
+        "sentence": "[atheism] We are what we are. Nothing more, nothing less. #spirituality",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "325": {
+        "sentence": "[abortion] I'm killing my baby tonight, I don't care if it's wrong or right!",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "326": {
+        "sentence": "[abortion] RT @user @user @user Everybody but the unborn, right?",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "327": {
+        "sentence": "[abortion] Pretend I'm a #tree and #save me. -babies everywhereyouthgen",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "328": {
+        "sentence": "[hillary] @user @user just defending my girl Hillary!",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "329": {
+        "sentence": "[feminist] You know you're in a patriarchy when women are the ones who are blamed for prostitution #whatisjustice #inequality",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "330": {
+        "sentence": "[hillary] Gwen being a good leader and training a new volunteer in rock hill.! #FellowsSC #HillaryForSC",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "331": {
+        "sentence": "[hillary] Because I'm against common core, common crooks and common lies! #NoHillary2016 #StopHillaryClinton2016 #WhyImNotVotingForHillary",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "332": {
+        "sentence": "[climate] Wearing a sweater at the end of June! #itfeelslikespring",
+        "generated_string": "(C)",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "333": {
+        "sentence": "[atheism] @user @user Read a book that isn't about a burning bush and maybe you'll learn something #LoveWins",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "334": {
+        "sentence": "[abortion] RT @user \"No law can give me the right to do what is wrong.\"  -Abraham Lincoln",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "335": {
+        "sentence": "[atheism] It's Ask an Atheist Day! Have a question?   #askanatheist",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "336": {
+        "sentence": "[hillary] RT @user Because I want young American women to be able to be proud of the 1st woman president",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "337": {
+        "sentence": "[hillary] @user @user I'm not a Genitalian",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "338": {
+        "sentence": "[abortion] I will agree to gay marriage if you agree to pro-life and then adopt babies that would have been aborted.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "339": {
+        "sentence": "[abortion] @user because it's not your baby, body or decision, nor does it effect your life in any way. So it's none of your business.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "340": {
+        "sentence": "[abortion] The Supreme Court justices are on fire this week #LoveWins",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "341": {
+        "sentence": "[hillary] Didn't think about that. Don't think I'd ever vote for someone with dual citizenship. Can't believe it's legal. #Bernie",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "342": {
+        "sentence": "[climate] Scary stat of the day: 7% of the area of urban greenspace in England has been lost since 2001 @user",
+        "generated_string": "(C)",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "343": {
+        "sentence": "[atheism] no matter what I face, at the end of the day, I know I will be okay, because I know the Maker of the day...         #HappyNote",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "344": {
+        "sentence": "[feminist] We are 51% of the population and only 17% of Congress. The #WarOnWomen is absolutely a real thing. Wake up, America.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "345": {
+        "sentence": "[abortion] Is there a gas that increases self-mutilation (tattoos, piercing, drugging, over-eating, & suicide) & violence? #waleg",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "346": {
+        "sentence": "[hillary] Hillary is killing it so far on the trail. She's finally showing her personal side and I think it will benefit her profoundly.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "347": {
+        "sentence": "[hillary] @user If you think Hillary isn't taking foreign money from Muslim brotherhood, you probably favor Obama as chief justice",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "348": {
+        "sentence": "[hillary] @user @user @user I hear the Peter Gunn theme. She's going to kick some serious GOP ass.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "349": {
+        "sentence": "[climate] That #Putin chap must be extremely #confused, it stuck between 2 old now #ideologies just between you & me! \"Regards D #peace",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "350": {
+        "sentence": "[abortion] @user good thing is that #DUP have consistently said ALL murder was + is wrong. SF were pro murder...still are.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "351": {
+        "sentence": "[hillary] @user If @user can do half of what he did then she would be doing is a favor",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "352": {
+        "sentence": "[hillary] @user We haven't even had the elections yet.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "353": {
+        "sentence": "[atheism] @user #ShameOnYou for putting politicians and physicians above #ParentalRights and #SB277",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "354": {
+        "sentence": "[feminist] Umrao Jaan Ada- a story of not just a life or prostitute but of poise and poesy.  #WOMANPOWER",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "355": {
+        "sentence": "[feminist] *watching house of cards with my dad* \"I could be First Lady.\" \"Why not president?\" \"YEAH DAD! Next woman president right here!\"",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "356": {
+        "sentence": "[abortion] It's great that same-sex marriage has been made legal, but how long will it take to make abortion illegal?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "357": {
+        "sentence": "[atheism] @user it is. faith means believing in something without evidence and with that you can justify anything. #scary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "358": {
+        "sentence": "[hillary] I got it! I got it!   A Hillary accomplishment!   She's managed to stay out of prison despite a 30-year crime spree. #tcot #ocra",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "359": {
+        "sentence": "[climate] #FF @user @user @user @user & @user Work for a #green energy future.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "360": {
+        "sentence": "[atheism] Religion is like a booger on the face of the earth. Atheists have the tissues.  #church #god #pray",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "361": {
+        "sentence": "[hillary] Sending u gay bear love from Chicago @user #HillaryMyPresident",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "362": {
+        "sentence": "[hillary] @user Compassion the new frontier Hillary will go where she's never gone before She'll need a village & a committee",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "363": {
+        "sentence": "[hillary] A proper introduction of Hillary Clinton should begin with five words: Will the defendant please rise #WhyImNotVotingForHillary",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "364": {
+        "sentence": "[climate] BC continues to burn. If this ain't a wake up call to everyone then nothing will be #Vancouver #bcwildfires",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "365": {
+        "sentence": "[hillary] @user End lawless #ClintonFoundation. Jail Butcher of #Benghazi. #Arrest rapist #BillClinton. #HillaryClinton",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "366": {
+        "sentence": "[abortion] Sadly, most health insurance plans don't cover abortions, so the price can be quite high....",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "367": {
+        "sentence": "[hillary] @user  A Rainbow logo? Did u know only 4% of the US is gay? (2010 Census). #WhyImNotVotingForHillary",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "368": {
+        "sentence": "[atheism] RT @user Let the gates of my life and city be opened for the King of glory to come in -Ps. 24:7",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "369": {
+        "sentence": "[hillary] I need @user & @user to stop emailing me. I love you, but I need my space. #stillvotingforyou",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "370": {
+        "sentence": "[atheism] STOP! Hold your peace and allow the All Powerful God time to fight the battle. Then, \"You Win!\" #believe #truth #hope #ButGod",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "371": {
+        "sentence": "[feminist] DEAR FEMINISTS  The problem with abortion is not \" too many rapes\" it is too much fucking WITHOUT condoms   #GamerGate",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "372": {
+        "sentence": "[hillary] @user @user @user Hillary campaign  will shortly announce that Sanders was born in Canada. Yeah that's it.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "373": {
+        "sentence": "[feminist] WHEN A FEMINIST IS IRRITABLE AND PREACHING FEMINISM YOU KNOW SHE'S MISPLACED HER VIBRATOR. #feminist #Feminists",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "374": {
+        "sentence": "[abortion] @user He who wears the shoes knows where it hurts but I'm Pro-life. #TheReadClub",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "375": {
+        "sentence": "[atheism] The Son of God became man so that we might become God. ~Athanasius",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "376": {
+        "sentence": "[feminist] @user @user @user @user @user I have to stop tweeting now cause @user wants his tea making.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "377": {
+        "sentence": "[atheism] Believe in God at your worst moments    #God #here #always #trust",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "378": {
+        "sentence": "[abortion] I feel the greatest destroyer of peace today is 'Abortion',... Mother Teresa",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "379": {
+        "sentence": "[atheism] @user Amen, and Amen. #Hallelujah , to the Lamb of God; For He is worthy to be praised!!! #PraisetheLord #Christians #Church #US",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "380": {
+        "sentence": "[atheism] I break curses of death spoken against America by people from other nations in the name of Jesus.",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "381": {
+        "sentence": "[hillary] @user : My name is Rebecca and my grandmother immigrated to Sunnybrook Farm. @user",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "382": {
+        "sentence": "[climate] @user there has been a ton of lightning up there every other day for the past week! #lolz",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "383": {
+        "sentence": "[abortion] @user As a former fetus I oppose #ProlifeYouth",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "384": {
+        "sentence": "[abortion] Is #America still \"One Nation Under God\" #violence #racism #samesex #LustWins #populationcontrol #hate #atheism #Secularism",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "385": {
+        "sentence": "[abortion] Without #life, the right to liberty and the pursuit of happiness aren't possible. #ProLifeYouth #AllLivesMatter",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "386": {
+        "sentence": "[atheism] Instead of : \"Let's have a quick word of prayer before we start.\" Try: \"Let's be quick to pray before we start.\" #undefeated #fca",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "387": {
+        "sentence": "[feminist] Those fucking feminists...   Sir Tim Hunt was fired over lies. Following his joke, he praised women in science.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "388": {
+        "sentence": "[abortion] Good morning @user Do you plan to tell @user that women on PEI deserve the right to choose? #cdnpoli #peipoli",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "389": {
+        "sentence": "[atheism] As bad as it looks. As chaos reeks havoc. As dark as the days grow. God still and forever will ever be, always in control. #PHN",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "390": {
+        "sentence": "[climate] There use to be a glacier on the equator.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "391": {
+        "sentence": "[atheism] Daily time in God's Word yields lasting freedom. #assurance",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "392": {
+        "sentence": "[hillary] #CPC thinks they can run antisocial personal attack advertising on #socialmedia! LOL! #cdnpoli #StopHarper #FeelTheBern #fnpoli",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "393": {
+        "sentence": "[abortion] Woah the hashtag puts the rainbow heart itself there that's weird #butimnotgay",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "394": {
+        "sentence": "[atheism] #Save your people, Lord, and bless those who are yours. Be their #shepherd, and take care of them forever. (Psalm 28:9 GNT)",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "395": {
+        "sentence": "[feminist] @user @user Then there's the added level of irony: Their chosen figureheads: Not really \"body positive\" amirite?",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "396": {
+        "sentence": "[hillary] The only way I support Hillary was if Elizabeth Warren ran or Karl Marx was running #2016 #Clinton2016",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "397": {
+        "sentence": "[hillary] .@HillaryClinton The spatula seems appropriate, given that it can be used to easily flip positions if the heat gets to high.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "398": {
+        "sentence": "[climate] I really can't stand the Catholic church but I think I have a crush on #PopeFrancis ! Shhhh, don't tell!  #AnimalRights",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "399": {
+        "sentence": "[abortion] @user @user @user Jesus says to trust him in ALL things not to put trust in men or the world.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "400": {
+        "sentence": "[feminist] Whether you label yourself a feminist or not I think it's important that we address equal rights.-Taylor Swift.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "401": {
+        "sentence": "[climate] The + 1 is a #democratic dip in \"deeper waters\" & no more re #why I'm here, regards Dion #peace #Democracy! #Goal? #Future???",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "402": {
+        "sentence": "[climate] Confession: the state of the world has been getting me down lately.  #deathsincustody #everydayracism",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "403": {
+        "sentence": "[feminist] Feminism is Radical Islam painted in pink.   #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "404": {
+        "sentence": "[abortion] @user @user Captors have already been born and are no longer part of the body of a pregnant woman. That's the difference.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "405": {
+        "sentence": "[abortion] When Laws are passed by SCOTUS that defy a Gods laws it is always the children who suffer. God bless the children. #promarriage",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "406": {
+        "sentence": "[climate] If ther clmate change alarmists come out in sept this year and tell me this was the hottest winter on record ill go postal",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "407": {
+        "sentence": "[feminist] Gender research helps to develop nursing research  theoretical frameworks, concepts and methodology. @user #research",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "408": {
+        "sentence": "[feminist] the fact that people think women need to be appealing and attractive to be heard/seen as equal is why we need feminism",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "409": {
+        "sentence": "[feminist] If you're a feminist, stop whining on the internet and step up your game. Guys in Baltimore riot for their cause. Get shit done.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "410": {
+        "sentence": "[climate] Australia is leading the way. Backwards. #MarriageEquaility #auspol",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "411": {
+        "sentence": "[abortion] Canada's legal definition of \"human being\" is based on 17th century science. It's time for an update. #ProLifeYouth #cdnpoli",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "412": {
+        "sentence": "[hillary] RT @user Follow if you stand against Hillary in 2016!",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "413": {
+        "sentence": "[feminist] @user @user hes lyin to u maam, u can see thru this transparent asshat. just call him a moron u no u wanna do it",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "414": {
+        "sentence": "[feminist] MRAs just tried to \"enlighten\" me, which went about as well as the flight of the Hindenburg.",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "415": {
+        "sentence": "[feminist] Ok armchair feminists got their panties wet. If you're a social justice warrior go out and do something. Get off tumblr.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "416": {
+        "sentence": "[climate] #MainauDeclaration2015.....lets push the Agenga worldwide without any fear #climatejustice2015",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "417": {
+        "sentence": "[abortion] It is so much fun having younger friends who are expecting babies. #beentheredonethat #chooselife",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "418": {
+        "sentence": "[climate] So, its 20 degrees celcius in mendoza argentina beginning of winter  #mendoza",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "419": {
+        "sentence": "[abortion] I'm pro choice for if you want to kill living babies, go right ahead.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "420": {
+        "sentence": "[feminist] They don't call it MALE-volent for no reason",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "421": {
+        "sentence": "[hillary] #everydaysexism Only > @user < may say what sexism is. The rest of y'all shut up.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "422": {
+        "sentence": "[abortion] People aren't 'pro-life' they're 'pro-birth'. When a mother can't provide what happens then?",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "423": {
+        "sentence": "[hillary] I would LMAO if some negro Democrat decides to run for President. #HillaryClinton2016 #HillarysBigAnnouncement #HillarysDonors",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "424": {
+        "sentence": "[hillary] Low key it would be interesting to have a female president.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "425": {
+        "sentence": "[feminist] People who call themselves beautiful are really the ugliest. #deep #edgy #Philosophy #BaltimoreRiots #Baltimore",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "426": {
+        "sentence": "[hillary] #Putin, #NothingMoreAmericanThan voting based for a politician to lead the country when she can't even handle email. #think",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "427": {
+        "sentence": "[hillary] Loved talking with Yvette today about education and women's voices in politics. Can't wait to see her on caucus day! #FellowsIA",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "428": {
+        "sentence": "[atheism] @user @user will be there with a few friends. Looking forward to it.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "429": {
+        "sentence": "[atheism] Could all those who believe in a god please leave. The meeting will now continue for the grown ups only.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "430": {
+        "sentence": "[feminist] I NEED FEMINISM BECAUSE- A man in a room full of women is ecstatic. A woman in a room full of men is terrified.",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "431": {
+        "sentence": "[climate] RT @user @user Looks like a great event. Green is the way forward!",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "432": {
+        "sentence": "[abortion] Pro-Choice is meaningless. Say what you mean. You stand for the right to choose to kill.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "433": {
+        "sentence": "[climate] In the U.S. coal is dead Al Gore @user #CannesLions",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "434": {
+        "sentence": "[hillary] of lear jets and fax machines...LOL @user \"woman of the people\" HA! #BestTheyveGot #SlushFund #UraniumDeal #SniperFire",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "435": {
+        "sentence": "[abortion] When you abort a baby, you don't just abort one person ...you abort generations.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "436": {
+        "sentence": "[climate] @user not to worry, our real enemy is #Obama",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "437": {
+        "sentence": "[feminist] RT @user 'BAD BITCH' is not a compliment",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "438": {
+        "sentence": "[abortion] @user @user At the same time, this decision ISN'T always a difficult one. Don't let #antichoice guilt-trip people.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "439": {
+        "sentence": "[climate] We Aren't The Dinosaurs, We're The Asteroid. #earth #extinction",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "440": {
+        "sentence": "[feminist] GETTING OFFENDED  Is the simplest, most effective lie to manipulate others. Feminism & Religions love it. #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "441": {
+        "sentence": "[abortion] Of mothers advising their daughter's to abort are insane! It's unacceptable!! #Condoms #ItsNotOnItsNotSafe",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "442": {
+        "sentence": "[abortion] In church for a Pro-life meeting. I will be the voice for the unborn. #SaveTheBabiesBumpThemAnimals #GodIsLoveSoLoveWins!!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "443": {
+        "sentence": "[hillary] Since #SNL ain't that funny anymore please @user run for president.. if even just for the hilarious debates between you &",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "444": {
+        "sentence": "[feminist] With or without this farmer's tan, I bang bare bitches #MisogynistColloquialisms #DontSayBitch",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "445": {
+        "sentence": "[feminist] .@TheActualSarah The UK is considering abolishing prisons for women completely because crime is a man's fault.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "446": {
+        "sentence": "[abortion] Size,Level of development, Environment,Degree of dependency do not affect a human's value. . A fetus is a human being #ProLifeYouth",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "447": {
+        "sentence": "[abortion] RT @user NEW video: \"I'm not seeing it as a human being.\" @user @user @user @user #prolife...",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "448": {
+        "sentence": "[atheism] And We created not the heavens and the earth, and all that is between them, for mere play,  [Quran 44:38]  #athiest",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "449": {
+        "sentence": "[feminist] @user Slut is a word made to degrade women, we shouldn't degrade anyone - it's their body's they can do what they like",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "450": {
+        "sentence": "[abortion] Preach! 'Black Sheriff Says if  #BlackLivesMatter,  They'd Protest at Abortion Clinics'. #ChooseLIFE #AllLivesMatter",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "451": {
+        "sentence": "[climate] Tonight - Academy of Science talk Tech solutions for climate change with Prof. Barry Brook #cantorandballtowers #Canberra",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "452": {
+        "sentence": "[climate] @user @user Some people r so guilt free",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "453": {
+        "sentence": "[hillary] #WhyImNotVotingForHillary she calls education a \"non-family enterprise\" #ImCommitted2DefeatHillary Are you? #ncpol @user",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "454": {
+        "sentence": "[hillary] Dick Morris: @user is \"fundamentally corrupt\". He should know! #copolitics  #wcs15",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "455": {
+        "sentence": "[feminist] Why is it bad for the Garrick Club to be men only but not bad for my gym to have a women only room? #Hypocrites",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "456": {
+        "sentence": "[feminist] Why do girls/women spend so much time to be pretty and attractive and then complain if they're reduced to a sex symbol?",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "457": {
+        "sentence": "[atheism] Thou shall think for ones self. #freethought #freethinker #reality",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "458": {
+        "sentence": "[atheism] I don't know which I'm more surprised by, the USA or Ireland, for their action on gay rights. #lgbt #USA #Ireland",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "459": {
+        "sentence": "[climate] srsly weirds me out i have to wear #sunscreen for the morning #dogwalk getting a #tan at 9am? #wtf",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "460": {
+        "sentence": "[abortion] Parents have left their role to the teachers! Parents need to have skills to reach out to their own children it's important!",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "461": {
+        "sentence": "[abortion] Oh look!!! So not only are antichoice strongly against pregnant people's human rights, they're also homophobic. Shocker. (Not)",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "462": {
+        "sentence": "[feminist] Anita #Sarkeesian - living the damsel in distress trope.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "463": {
+        "sentence": "[abortion] A nation that kills its own children is a nation without hope. -Pope Saint John Paul II #ProLifeYouth #AllLivesMatter",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "464": {
+        "sentence": "[feminist] RULES TO LIVE BY  Seek logic in things, even if it looks like a waste of time, including feminism.   #GamerGate",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "465": {
+        "sentence": "[hillary] Thanks @user for participating! WE are lucky to have YOU here in Iowa. #FellowsIA",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "466": {
+        "sentence": "[feminist] #SignsYoureInTheUSA You are attacked by feminists who labels you the patriarchy for cooking sunny side up eggs",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "467": {
+        "sentence": "[abortion] Do you know anything about the right of bodily autonomy? Describe it then if you don't think the fetus takes it away from her",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "468": {
+        "sentence": "[hillary] Today's number is 8! That's how many years old Jesus was when he learned to ride a bike!  Pretty cool dude! #USWNT #proudmom",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "469": {
+        "sentence": "[abortion] Im against abortion & i stand by my opinion. No, its NOT just a mass of cells.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "470": {
+        "sentence": "[hillary] @user I think our country is ready for a female pres, it can't ever be Hillary",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "471": {
+        "sentence": "[feminist] @user Have you considered changing your Twitter handle to vagina monologue?",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "472": {
+        "sentence": "[feminist] Sometimes I overheat and want to take off my shirt but can't because of social expectations of people with breasts. ;n;",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "473": {
+        "sentence": "[atheism] Know that God is always listening, always answering-maybe not in ways you had hoped, but in ways that he knows are best #prayerworks",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "474": {
+        "sentence": "[climate] Second heatwave hits NA NW popping up everywhere, and floods too, record wildfires in canada, what a mess,  time up!",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "475": {
+        "sentence": "[atheism] I know why he has to do it. Given the audience and the events. But the God talk in President Obama's speech jars with me. A lot.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "476": {
+        "sentence": "[feminist] Because all human beings are created equally by nature.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "477": {
+        "sentence": "[abortion] Every human person - is a being of inestimable worth created in the image and likeness of God. -St. JPII",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "478": {
+        "sentence": "[climate] @user well they should! Why do you think people in Karachi r dying? because we don't care about our environment!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "479": {
+        "sentence": "[hillary] @user I'm just hoping we don't have to resurrect the no H8 for Hillary's second term.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "480": {
+        "sentence": "[atheism] RT @user Ye are the light of the world. A city that is set on an hill cannot be hid. Matthew 5:14 #Shine #BeLight",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "481": {
+        "sentence": "[atheism] @user Amber Rudd is a joke, trying too much to espouse #Thatcherism. #Greece #BAND AID, help our own, be a human being,",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "482": {
+        "sentence": "[feminist] to all the girls who ' always wear their invisible crown '  I 'always carry a gun '  #Lionesses",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "483": {
+        "sentence": "[hillary] I'm 19 years old and care about politics and elections.... I feel like I'm 67 years old",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "484": {
+        "sentence": "[feminist] #HowToSpotAFeminist?-> 3 Feminists believe in rape culture instead of their erotomania + delusions of persecution.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "485": {
+        "sentence": "[abortion] A pregnancy, planned or unplanned, brings spouses,families & everyone closer to each other. #Life is beautiful! #USA",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "486": {
+        "sentence": "[feminist] Heterosexual male's sexual orientation is not a social/capitalist construct that it can be changed with a blink of an eye.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "487": {
+        "sentence": "[hillary] I'm in a better place now that I got some coffee, now time to grow these grassroots   #sctweets",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "488": {
+        "sentence": "[feminist] @user -- give us a follow back.   #feminist",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "489": {
+        "sentence": "[hillary] @user She would have to have a conscious to be haunted. @user #killary #Marxism",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "490": {
+        "sentence": "[feminist] @user ya but you said it \"sexily\" #yoga #sjw #vegan",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "491": {
+        "sentence": "[feminist] Radios r filled with feminist and rape propaganda. Feminism is alive n well in Malaysia. Their rape guilt tactics won't silence me",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "492": {
+        "sentence": "[abortion] @user \"If you don't draw the line where I've arbitrarily drawn it, you can't draw it anywhere.\" Nonsense.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "493": {
+        "sentence": "[climate] RedScareBot: Simple Malarkey RT gingerdr Global Warming/Climate Change all a HOAX. Communist agenda for control #sustainabil...",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "494": {
+        "sentence": "[hillary] I'd still rather have Aaron Hernandez as President than Hillary.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 1
+    },
+    "495": {
+        "sentence": "[abortion] @user And where is @user ? Nowhere to be seen - cause they only care about",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "496": {
+        "sentence": "[atheism] How did the crucifixion of #Christ lead the world to #salvation, when the only thing it started was the #DarkAges? #skepticism",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "497": {
+        "sentence": "[hillary] The Democrats are not creating Al QAEDA, they are creating A NUCLEAR ISIS.  THINK ABOUT THAT.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "498": {
+        "sentence": "[abortion] @user whoa whoa whoa. I don't care about you having sex, but when you're pregnant, there's another life involved.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "499": {
+        "sentence": "[hillary] Wondering what the NEXT idiotic GOP smear against @user will be. It's coming for sure. Just don't know details yet.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "500": {
+        "sentence": "[hillary] @user you are set to lose if ur campaign is based on critics instead of proposing #bushfail",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "501": {
+        "sentence": "[feminist] Feminist outrage over American girls being recruited by ISIS? Zero.",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "502": {
+        "sentence": "[climate] It's hot af in #seattle. This is not normal! #hotAF",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "503": {
+        "sentence": "[hillary] U Missouri at KC got Chelsea caus Hils cost too much. Chels could arrive w/ mom - no xtra charge. @user",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "504": {
+        "sentence": "[abortion] @user @user and most Islanders have different definitions of \"timely access\". #irony #peipoli #peivotes",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "505": {
+        "sentence": "[abortion] The right to control one's body is not a license to kill.Youth",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "506": {
+        "sentence": "[hillary] In high school, decided to be the first woman president in 2016, but I never got into politics & don't have Trump's money.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "507": {
+        "sentence": "[hillary] Is there a Govt restart button? Someone needs to push that thing. #RememberBenghazi2016 #PatriotsWillRise",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "508": {
+        "sentence": "[abortion] I don't hate LGBT but I disagree with same-sex marriage. #SacramentofMatrimonyisSacred",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "509": {
+        "sentence": "[feminist] Just watched Mad Max: Fury Road.  Amazing! Everything! And as a woman watching this film... Amazed. #MadMaxFuryRoad",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "510": {
+        "sentence": "[abortion] Your life is worth a lot. Don't believe any \"compassionate\" politicians or doctors or friends who tell you otherwise. You matter.",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "511": {
+        "sentence": "[feminist] The problem with liberals' tolerance is that it is only extended to those who agree with them #tcot",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "512": {
+        "sentence": "[climate] Oh: Watching the #news re #Greece currently, it's ([all]) #relative re #why I'm here! Re's D #peace #GMS #Democracy #Goal???",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "513": {
+        "sentence": "[atheism] Pain and setbacks are a part of life. Stay in faith. Don't put a question mark where #God put a period.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "514": {
+        "sentence": "[abortion] So mint!  Listening to @user LIVE & he s talking about #MargaretSanger being total Evil. Even if you're pro-#Abortion!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "515": {
+        "sentence": "[abortion] PRAYERS FOR BABIES Urgent prayer in Detroit MI ...two in San Diego CA&one in San Antonio  Life begins at conception",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 1
+    },
+    "516": {
+        "sentence": "[climate] @user Kudos to these young people! Next generation of activists! #OnlyOneEarth",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "517": {
+        "sentence": "[atheism] countless more will die until this race will die by self inflicted genocide #kuwait #shunpoliticalislam",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "518": {
+        "sentence": "[abortion] Inching toward diabetes while supporting @user at #ChocolateMadness 2015. #mapoli",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "519": {
+        "sentence": "[hillary] If I ever meet Hillary Clinton I will have died and then come back to life b/c I will be so happy #idol",
+        "generated_string": "(A)",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "520": {
+        "sentence": "[feminist] @user @user Well you are right, its pointless for you to try. Youre still an example of why there are",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "521": {
+        "sentence": "[hillary] EVERYDAY AMERICANS AND THEIR FAMILIES NEED A CHAMPION AND HILLARY WILL BE THAT CHAMPION.",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "522": {
+        "sentence": "[climate] Observations on the atmosphere and oceans reflect the human influence in climate change via Dr. Dimitra Founda #rengreece",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "523": {
+        "sentence": "[climate] Feeling like #SCOTUS got it right, right, right ... then very wrong. Sigh. #Climatedenial",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    }
+}

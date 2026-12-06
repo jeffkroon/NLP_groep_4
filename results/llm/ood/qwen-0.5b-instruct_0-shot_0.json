@@ -1,0 +1,3722 @@
+{
+    "0": {
+        "sentence": "[hillary] If a man demanded staff to get him an ice tea he'd be called a sexists elitist pig.. Oink oink #Hillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "1": {
+        "sentence": "[hillary] We're out here in G-town, and where are you  #sctweets",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "2": {
+        "sentence": "[hillary] If you're not watching @user speech right now you're missing her drop tons of wisdom.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "3": {
+        "sentence": "[hillary] How can she live with herself? #Benghazi",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "4": {
+        "sentence": "[hillary] Jimmy Fallon music playing. Thank you .... #DonaldTrump  ... for driving Latinos and Gays out to vote by the millions.  Love,",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "5": {
+        "sentence": "[hillary] When you fav supports the wrong candidate  (@ladygaga)  #Bernie2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "6": {
+        "sentence": "[hillary] Yes HRC subject 2 dbl standard Smh Come on @user @user U Knew @user Donations Would b Scrutinized; Spun!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "7": {
+        "sentence": "[hillary] @user and the sheeple will still vote for her",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "8": {
+        "sentence": "[hillary] It's Monday night,do you know where your Hillary supporters are? In Rock Hill at our Amazing Phone bank! Come join!HillaryforSC",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "9": {
+        "sentence": "[hillary] @user let's go shoot your now today.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "10": {
+        "sentence": "[hillary] @user you are set to lose if ur campaign is based on critics instead of proposing #bushfail",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "11": {
+        "sentence": "[hillary] @user @user @user  Thank you so much for FAVs and RTs!!! #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "12": {
+        "sentence": "[hillary] I will be there when your little tree has run out of smell. #ThatChampion",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "13": {
+        "sentence": "[hillary] @user hey I just checked your blog. Kudos! Keep it up!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "14": {
+        "sentence": "[hillary] @user we lost 4,000 of our Military boys when your President pulled out of Iraq.  #LiberalConsequences",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "15": {
+        "sentence": "[hillary] Despite today's ruling, our struggle to end LGBT discrimination is also far from finished - @user #VirginiaJJ",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "16": {
+        "sentence": "[hillary] @user   #wgn #WGNTV - now mentions ROMNEY? #Hillary CARE = ROMNEY CARE = #Obamacare -- now PUBLIC OPTION for ALL",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "17": {
+        "sentence": "[hillary] I can vote in 2016 after all ayyyyyyyyyy",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "18": {
+        "sentence": "[hillary] Much like you good people I forgot about my #livetweetingbladerunner a couple weeks ago #callback #potroast #cartography #blue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "19": {
+        "sentence": "[hillary] #Univision ignores Latino candidate Marco Rubio because he doesn't fit their narrative.They're invested with Hillary #rubio2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "20": {
+        "sentence": "[hillary] The most revealing part about Hillary's released emails is that they're pretty much as boring as mine. #nofriends",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "21": {
+        "sentence": "[hillary] Lol why do so many people around here hate Hillary?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "22": {
+        "sentence": "[hillary] @user @user Fortunately Bryan he does not have a saying on that  #freeallfour",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "23": {
+        "sentence": "[hillary] @user @user Hillary's New Campaign slogan is:  HILLARY - NOTHING TO HIDE BUT THE TRUTH!  #tcot #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "24": {
+        "sentence": "[hillary] Hopefully Hillary Clinton gets cancer and dies before she gets the opportunity to embarrass our country any further. #july4th",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "25": {
+        "sentence": "[hillary] @user it must be hard work burying the @user anti-LGBT rights record #LoveWins #FeelTheBern",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "26": {
+        "sentence": "[hillary] I wish Bernie's fans would stop screaming. #Bernie2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "27": {
+        "sentence": "[hillary] Trump's inauguration speech (God Forbid)!!.....Me-me-me-me-China-me-me,\"did i mention me yet!?..where's my hairspray China",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "28": {
+        "sentence": "[hillary] Lets remember #dickcheney is an unindicted war criminal b4 we start yelling #Benghazi day after day. Will we ever see justice?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "29": {
+        "sentence": "[hillary] I am a big HILLARY Clinton supporter. My plan is working, poor Donnie doesn't even know. #Trump2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "30": {
+        "sentence": "[hillary] @user @user Totally agree, Hillary is an incompetent scandal ridden phony.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "31": {
+        "sentence": "[hillary] Obama give Americans OVERTIME Pay! Republicans give Americans Welfare Checks! #tcot #UniteBlue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "32": {
+        "sentence": "[hillary] @user NOT EVEN A LITTLE BIT!!! #Nobama #WeMissYouGipper",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "33": {
+        "sentence": "[hillary] @user Will #pervert #BillClinton be there if winner is teen girl? #HillaryClinton #Democrats #liberals #tlot #GOP",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "34": {
+        "sentence": "[hillary] @user @user shhh, go get me an iced tea.....",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "35": {
+        "sentence": "[hillary] @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "36": {
+        "sentence": "[hillary] #AskBobby would you blame an obscure film maker for the death of #USAmbassador in #Benghazi like",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "37": {
+        "sentence": "[hillary] Hillary's New Campaign slogan is:  HILLARY - NOTHING TO HIDE BUT THE TRUTH!  #tcot #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "38": {
+        "sentence": "[hillary] @user Is there anything about the Clintons that is not fraudulent?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "39": {
+        "sentence": "[hillary] Hillary LIES, yet people still desire her as the President of the United States. #sad",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "40": {
+        "sentence": "[hillary] This weekend is the Hillary For America Weekend of Action & I hope you'll participate. -L #California",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "41": {
+        "sentence": "[hillary] @user report shows U.S. State Department cannot locate 15 of Hillary Clinton's Private Emails.  Not so fast, Hillary!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "42": {
+        "sentence": "[hillary] #HillaryClinton might want to book smaller venues for her rallies, if not many empty seats will be seen on TV, that's bad lol",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "43": {
+        "sentence": "[hillary] @user including repealing the first amendment. Way to go",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "44": {
+        "sentence": "[hillary] @user @user   Support encourage #HillaryClinton president #UnitedStates world is success of women in  world",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "45": {
+        "sentence": "[hillary] @user Remember when millions of GWBush's emails went missing or deleted re Iraq War and nobody had a hearing? Yawn!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "46": {
+        "sentence": "[hillary] @user Did you feel same about #BillClinton's latest assault of teen girl? #hypocrite #HillaryClinton #Hillary_2016_NO",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "47": {
+        "sentence": "[hillary] #DemocRAT2014Slogans: \"Why work? When you can VOTE DemocRAT - twice!\" #tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "48": {
+        "sentence": "[hillary] Everything Hillary touches ends up being a scam, a lie, a cover-up, or a failure. William L. Just who we want as president.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "49": {
+        "sentence": "[hillary] In high school, decided to be the first woman president in 2016, but I never got into politics & don't have Trump's money.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "50": {
+        "sentence": "[hillary] @user Exactly what I don't want to see happen in America.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "51": {
+        "sentence": "[hillary] @user I want you to President for a 3rd term!!! Please make it happen LOL! I'm fine with",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "52": {
+        "sentence": "[hillary] Great to see my mentor @user at #DCinSD. And she's right we have the most qualified candidate ever running for POTUS.",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "53": {
+        "sentence": "[hillary] RT @user 1 of select few people fired 4 being 2 unethical 2 investigate Watergate",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "54": {
+        "sentence": "[hillary] How much was Monica getting paid when Bill's burrito squirted sauce all over her pretty blue dress? @user @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "55": {
+        "sentence": "[hillary] Hillary Clinton might end up having my vote. She's been tackling so many issues that America needs to face.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "56": {
+        "sentence": "[hillary] of lear jets and fax machines...LOL @user \"woman of the people\" HA! #BestTheyveGot #SlushFund #UraniumDeal #SniperFire",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "57": {
+        "sentence": "[hillary] Hillary is on her way to #Baltimore to be their champion. #BaltimoreRiots",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "58": {
+        "sentence": "[hillary] @user That should have been done BEFORE she got rid of it!!! #NoHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "59": {
+        "sentence": "[hillary] Yes, do tell US, name one of her accomplishments",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "60": {
+        "sentence": "[hillary] @user @user now i can live in peace",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "61": {
+        "sentence": "[hillary] @user #freedom_justice_equality_education for innovation and development to make #happy_life i Utopia",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "62": {
+        "sentence": "[hillary] .@HillaryClinton is a droid & someone's programmed her to say things - thinks she doesn't have to WORK to win so she ISN'T!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "63": {
+        "sentence": "[hillary] @user #MamaHillary is making the case here & just exclusively how to deal with complex social issues. #cnn #bbc #Mamaclinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "64": {
+        "sentence": "[hillary] Let's make Secretary Clinton, President Clinton - @user @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "65": {
+        "sentence": "[hillary] Today's number is 8! That's how many years old Jesus was when he learned to ride a bike!  Pretty cool dude! #USWNT #proudmom",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "66": {
+        "sentence": "[hillary] Leader of free world. Global navigating. Interacting with the international community. Beyond big crowds. Learned lesson.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "67": {
+        "sentence": "[hillary] Moving forward, our next focus should be making higher education more attainable and eliminating the gender pay gap",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "68": {
+        "sentence": "[hillary] @user @user Then you know how slippery snakes slither over shards of glass!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "69": {
+        "sentence": "[hillary] @user @user #Stephens begged for his life & @user @user is begging for ur vote #NotAChanceInHell",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "70": {
+        "sentence": "[hillary] @user @user @user @user @user @user @user @user @user He cool, but NO",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "71": {
+        "sentence": "[hillary] Respect FOR the law and respect BY the law Yes, needed desperately.  #BaltimoreRiots",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "72": {
+        "sentence": "[hillary] Exciting to hear more about our Fellows all across the country on tonight's call. Special shout-out to the #FellowsIA.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "73": {
+        "sentence": "[hillary] @user @user #HillaryClinton, the US presidency is a testament to the success of #women their role in the world",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "74": {
+        "sentence": "[hillary] Hilary has lied, deleted Benghazi emails, and betrayed the trust of Americans scandal after scandal.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "75": {
+        "sentence": "[hillary] @user @user > With continued #Obama's & @user Admin policymaking, #USA will become #Greece! #WakeUpAmerica #NJ",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "76": {
+        "sentence": "[hillary] The Dukes of Hazzard has been on tv for 36 years, yet you weren't offended until the #liberals told you to be.  #unitedblue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "77": {
+        "sentence": "[hillary] RT @user One-percenter lied about being #DeadBroke No more lies. NO to",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "78": {
+        "sentence": "[hillary] @user bad wife, bad role model for women, bad lawyer, bad First Lady, bad Senator, horrible Secretary of State.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "79": {
+        "sentence": "[hillary] CEO pay the target for 2016 election. From someone who makes more than most CEO's but you drank the Kool-Aid.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "80": {
+        "sentence": "[hillary] @user @user Thank you so much for RTs!!! #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "81": {
+        "sentence": "[hillary] #CarlyFiorina on #hannity, very impressive. A serious presidential candidate vs. A bad actress.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "82": {
+        "sentence": "[hillary] The owner of Univisin, donated as much as $25 million to the Clinton Foundation, his wife sits on its board #Univision #Trump",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "83": {
+        "sentence": "[hillary] @user Who gives a rate ass what a Old Queen has to say about Clarence Thomas?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "84": {
+        "sentence": "[hillary] It's a miracle, suddenly #Democrats don't mind having someone who voted for war.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "85": {
+        "sentence": "[hillary] Although I certainly have disagreements, after reading about @user I much rather have him than @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "86": {
+        "sentence": "[hillary] @user Hillary pandering with her logo. #ClintonFoundationscandal #ClintonCash",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "87": {
+        "sentence": "[hillary] @user Thanks for the follow David, may God bless you and your family.  #freeallfour",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "88": {
+        "sentence": "[hillary] The biggest dumps of bad info is b4 a holiday weekend. What comes out of WH and state dept today? #HillaryEmails  #LiarLiar",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "89": {
+        "sentence": "[hillary] Great comments by @user about pathological liar #HillaryClinton .",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "90": {
+        "sentence": "[hillary] @user @user I'm for CHANGE and EQUALITY",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "91": {
+        "sentence": "[hillary] Sending u gay bear love from Chicago @user #HillaryMyPresident",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "92": {
+        "sentence": "[hillary] Do America a favor, If you feel you must vote for a woman candidate, Vote for #Carly2016 who at least has integrity unlike",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "93": {
+        "sentence": "[hillary] @user cuz you know I'm such a feminist",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "94": {
+        "sentence": "[hillary] Hillary has lied, deleted Benghazi emails, and betrayed the trust of Americans scandal after scandal.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "95": {
+        "sentence": "[hillary] Just met an awesome supporter on the CX bus! He said \"Hillary is one strong woman and we need that for our country.\" #FellowsNV",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "96": {
+        "sentence": "[hillary] @user  A Rainbow logo? Did u know only 4% of the US is gay? (2010 Census). #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "97": {
+        "sentence": "[hillary] @user @user Do you stand for #BillClinton assaulting teen girls too? #ReadyForHillary #HillaryClinton #Clinton2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "98": {
+        "sentence": "[hillary] Denial. It works for Hillary, why not the Mayor of #Baltimore. #DemocratLiesMatter",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "99": {
+        "sentence": "[hillary] @user she ain't no ways tired of being a dumbass",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "100": {
+        "sentence": "[hillary] I'm really excited for 2016 after finding out the amount @user raised. We got this.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "101": {
+        "sentence": "[hillary] @user The deceit hand? Thats a hand you know well. Right?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "102": {
+        "sentence": "[hillary] We can't expect change if we continue to vote for the same people. You have to take a chance 4yrs is not that long #Bernie2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "103": {
+        "sentence": "[hillary] @user Right. Words no longer have meaning. Like Clintons,\"It depends on what the meaning of 'is' is.\" More if we don't",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "104": {
+        "sentence": "[hillary] Didn't think about that. Don't think I'd ever vote for someone with dual citizenship. Can't believe it's legal. #Bernie",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "105": {
+        "sentence": "[hillary] Wow RT \"@greta Baltimore Orioles to play tomorrow but no public allowed\" #BaltimoreRiots #FreddieGray #ThanksObama #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "106": {
+        "sentence": "[hillary] SCOTUS dealt a blow to Hillary Clintons last campaign 'promise'... What is she running on now? Corruption, lies, and deceit.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "107": {
+        "sentence": "[hillary] Will the media ever get real with Hillary? #2016 #Benghazi #Clinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "108": {
+        "sentence": "[hillary] @user took me a minute to realize where this came from",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "109": {
+        "sentence": "[hillary] It's good that after 30 years in public service (with zero accomplishments), Hillary is finally ready 2 serve the public! Lolol",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "110": {
+        "sentence": "[hillary] @user  \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "111": {
+        "sentence": "[hillary] RT @user Hillary for the win",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "112": {
+        "sentence": "[hillary] I just want my dog to stop eating the trash",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "113": {
+        "sentence": "[hillary] She's NOT a WOMAN, she's a POLITICIAN. #WhyImNotVotingForHillary #StopHillaryClinton2016 #Benghazi #savetheUSA",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "114": {
+        "sentence": "[hillary] #Putin, the last thing the US needs right now is another #Clinton or #Bush in the White house. We're a dynasty now? #Jeb2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "115": {
+        "sentence": "[hillary] At least the few mistakes made by @user candidates on the campaign aren't felonies like the ones@HillaryClinton makes.#OhHillNo",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "116": {
+        "sentence": "[hillary] @user @user There is no enthusiasm gap, Mr. Lawrence!    -@TheHRCSuperVols   @user @user #Hillarymen",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "117": {
+        "sentence": "[hillary] @user @user @user This is why I'm not voting for Hillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "118": {
+        "sentence": "[hillary] I'm a woman. Can I be President? @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "119": {
+        "sentence": "[hillary] Also, I finally moved to @user today! Will be much easier to get around going forward! #moving",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "120": {
+        "sentence": "[hillary] I just gave an unhealthy amount of my hard-earned money away to the big gov't & untrustworthy IRS. #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "121": {
+        "sentence": "[hillary] @user @user She's the animal!! She's also a sellout!!! Ppl that vote for her are sellouts!! #NoHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "122": {
+        "sentence": "[hillary] The Democrats are not creating Al QAEDA, they are creating A NUCLEAR ISIS.  THINK ABOUT THAT.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "123": {
+        "sentence": "[hillary] Why does the \" shit barometer \" always rise when Republicans speak? #USA #July4",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "124": {
+        "sentence": "[hillary] I got it! I got it!   A Hillary accomplishment!   She's managed to stay out of prison despite a 30-year crime spree. #tcot #ocra",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "125": {
+        "sentence": "[hillary] #SOCIALMEDIA is NOT for #sociopaths & #psychopaths. If you insult people u don't know, you are the above. Resign. #feelthebern",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "126": {
+        "sentence": "[hillary] Today LOVE won and Hate was defeated. #MorningJoe #UnitedBlue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "127": {
+        "sentence": "[hillary] @user @user Hey Hillary is on her to way to buy votes too! #HillarySoOld",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "128": {
+        "sentence": "[hillary] @user come on, Iowa! For better USA and the ROW",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "129": {
+        "sentence": "[hillary] Obama:  climate change or bush?  Who to blame...?  Hillary:  right wing conspiracy in Baltimore. #BalitmoreRiots",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "130": {
+        "sentence": "[hillary] @user  I love how you pay more attention to the democratic candidate than you own republican candidates #KnowTheEnemy",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "131": {
+        "sentence": "[hillary] @user How could we support it if it was secret??? #NoHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "132": {
+        "sentence": "[hillary] @user is quite obsessed with emails and transparency. Why did Hillary Clinton destroy her emails? #clintonemail",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "133": {
+        "sentence": "[hillary] @user @user  That God for global warming melting icebergs, never gets prosecuted for her crimes #Liberals",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "134": {
+        "sentence": "[hillary] Too many women in too many countries speak the same language  of silence. HILLARY CLINTON #HillaryCliton #Hillary4Women",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "135": {
+        "sentence": "[hillary] #Obama is riding high!! #ObamaCare #LoveWins #Republicans tearing out their hair, whatever is left of it ..Next is #SCOTUS",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "136": {
+        "sentence": "[hillary] Fashion News: Hillary has a new clothing line coming out called Flip Flops R US   #tcot #Benghazi",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "137": {
+        "sentence": "[hillary] RT @user If Hillary IS elected, I have my transition team together to smoothly move me from a racist to a sexist.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "138": {
+        "sentence": "[hillary] Because I'm against common core, common crooks and common lies! #NoHillary2016 #StopHillaryClinton2016 #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "139": {
+        "sentence": "[hillary] @user @user She will be a  #CenterHitler.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "140": {
+        "sentence": "[hillary] Hillary Clinton for Ambassador to ISIS.",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "141": {
+        "sentence": "[hillary] @user  #freedom_justice_equality_education for innovation and development to make #happy_life i Utopia",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "142": {
+        "sentence": "[hillary] @user I wish u were in Benghazi instead of those great people, chronic liar and power hungry animal",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "143": {
+        "sentence": "[hillary] @user gee,  what a busy schedule she had.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "144": {
+        "sentence": "[hillary] Can @user help Cuckold Conservatives win in 2016!  More cuckoldry please!  #Christie2016 #DonaldTrump #UniteBlue #p2",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "145": {
+        "sentence": "[hillary] A proper introduction of Hillary Clinton should begin with five words: Will the defendant please rise #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "146": {
+        "sentence": "[hillary] Forgive #CherylRios of her stupid comments about women being president. She will blame it on that time of the month anyways.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "147": {
+        "sentence": "[hillary] #ThingsYouDontSayAsAPolitician  I don't feel no ways tired. Go to the back of the line. What difference does it make?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "148": {
+        "sentence": "[hillary] Do we breathe & live or ignore & collectively succumb to toxins of political, ecological, unwanton oligards? #p2 #bernie2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "149": {
+        "sentence": "[hillary] @user Bernie Sanders had record crowds in Madison wis why no mention from you guys you talked about trump #Trump",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "150": {
+        "sentence": "[hillary] @user @user Maybe a woman should be President.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "151": {
+        "sentence": "[hillary] @user can't even run NJ and wants to be president? I'd vote for him before @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "152": {
+        "sentence": "[hillary] #KCA #VoteJKT48ID RfWheels3015: davidjones720 rratkinson Right I mean what the heck is an #ArabDonorGroup ?? #HillaryEmails #D...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "153": {
+        "sentence": "[hillary] Spoke to @user today in NYC. Wow! So smart and impressive!!!",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "154": {
+        "sentence": "[hillary] #Obama administration lies again.. Knew of #HillaryEmails being private.. transparency????",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "155": {
+        "sentence": "[hillary] @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "156": {
+        "sentence": "[hillary] I want America to great again #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "157": {
+        "sentence": "[hillary] Cruz-- Perry 2016 @user @user It's the only win-win choice",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "158": {
+        "sentence": "[hillary] @user WOW, she's one to talk",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "159": {
+        "sentence": "[hillary] @user The guy w/ the #Benghazi sign has guts Loveit #NoHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "160": {
+        "sentence": "[hillary] If you support @user you are supporting another term of the policies of George W Bush. #democrats #mepolitics",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "161": {
+        "sentence": "[hillary] #HillaryClinton We've all been waiting for your rainbow-striped pantsuit  #fashionista #LoveWins",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "162": {
+        "sentence": "[hillary] RT @user Because I want young American women to be able to be proud of the 1st woman president",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "163": {
+        "sentence": "[hillary] In 2013 Clinton Foundation collected $140M and spent $9M on direct aid, in 2014 they raised $500M and spent $100M on direct aid!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "164": {
+        "sentence": "[hillary] Overheard at the Davenport open house: \"Oh, I know you from Facebook!\" #DigitalOrganizing",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "165": {
+        "sentence": "[hillary] @user Thank you for adding me to your list",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "166": {
+        "sentence": "[hillary] @user @user It should be illegal for an employer to discriminate against their workers. #EqualityForAll",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "167": {
+        "sentence": "[hillary] @user She would have to have a conscious to be haunted. @user #killary #Marxism",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "168": {
+        "sentence": "[hillary] You don't have to be a lawyer to know the Clintons violated ethics rules.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "169": {
+        "sentence": "[hillary] Too far @user That's just too fucking far. #BaltimoreUprising #Obama",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "170": {
+        "sentence": "[hillary] @user @user she also voted for the Iraq war and was responsible for gathering @user votes to support it.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "171": {
+        "sentence": "[hillary] Night, sleep tight, don't let Hillary bite. says @user   \"Nightmares\" is all I say.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "172": {
+        "sentence": "[hillary] Why is Hillary lying AGAIN about something news worthy? What's news worthy is if she doesn't lie about something",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "173": {
+        "sentence": "[hillary] Great that @user attended #ClementaPinckney 's funeral today!!",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "174": {
+        "sentence": "[hillary] Problem with #libertarian is it's not even a decreed party. A house devided against itself, will not stand. think this news to",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "175": {
+        "sentence": "[hillary] Hillary is killing it so far on the trail. She's finally showing her personal side and I think it will benefit her profoundly.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "176": {
+        "sentence": "[hillary] @user @user I'm glad that you will now slice all round.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "177": {
+        "sentence": "[hillary] Use your brain, keep Hillary out of the White House.Clinton2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "178": {
+        "sentence": "[hillary] @user @user They know they're going to lose to HRC so they keep trying!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "179": {
+        "sentence": "[hillary] A body-cam on every cop, private servers for Cabinet Secretaries.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "180": {
+        "sentence": "[hillary] Do you know what would REALLY PISS .@HillaryClinton OFF?  .@VP .@JoeBiden runs against her. LMAO!   #WakeUpAmerica No longer is",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "181": {
+        "sentence": "[hillary] I really need my new @user shirt to come in. Meeting some people at the brewery same night as a Bernie meetup there.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "182": {
+        "sentence": "[hillary] @user @user Here ya go teddy boy..the world is getting HOTTER!! It's called GLOBAL WARMING!!  You're such a PUTZ!!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "183": {
+        "sentence": "[hillary] RT @user Are y'all #TexasTech #RedRaiders ready for #MarcoRubio in #2016 #TTU #TexasTechUniversity #Rubio #Texas #N...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "184": {
+        "sentence": "[hillary] @user @user And Abedin's penumbra, the Muslim Brotherhood. Her connection is incontrovertible #HumaAbedin",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "185": {
+        "sentence": "[hillary] Folks, this is what happens when Liberals are in control! All hell breaks loose! Had enough yet?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "186": {
+        "sentence": "[hillary] U Missouri at KC got Chelsea caus Hils cost too much. Chels could arrive w/ mom - no xtra charge. @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "187": {
+        "sentence": "[hillary] @user #Love_peace and peaceful coexistence of all no to violence and #terrorism",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "188": {
+        "sentence": "[hillary] I'm thinking #Hillary throws #Chelsea under the bus to end #Foundation firestorm.  #ClintonCash #TheGreaterGood #election2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "189": {
+        "sentence": "[hillary] @user like I tweeted you way back when, #ACA software can be fixed , but GOP strategic mistake of 'repeal' can't be fixed",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "190": {
+        "sentence": "[hillary] @user Shocked she didn't burst into flames! #WakeUpAmerica #makeAmericaGreatAgain",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "191": {
+        "sentence": "[hillary] It's official. Every single #GOP member is now a candidate for #POTUS. Who needs #leadership when you have a #soapbox?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "192": {
+        "sentence": "[hillary] Technically, a president with raging hormones could refer to estrogen, testosterone or anabolic steroids #IBlamePublicSchools",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "193": {
+        "sentence": "[hillary] @user @user 2 years ago #Hillary never answered whether she used private email #Liberal media passed on reporting",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "194": {
+        "sentence": "[hillary] #AmericaDeadBrokeSLOWLY SLOWLY China wants the yuan to replace the U.S. dollar as the world's new global currency.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "195": {
+        "sentence": "[hillary] I dreamt about Hilary Clinton last night. Does this mean her plans to control us and take over the world are coming true?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "196": {
+        "sentence": "[hillary] @user R U desperate or what? 3rd Hillary tweet on my timeline 2day. NOT gonna vote 4 U!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "197": {
+        "sentence": "[hillary] It's time that we move from good words 2 good works, from sound bites 2 sound solutions HILLARY CLINTON #HillaryClinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "198": {
+        "sentence": "[hillary] @user SO? THt will NEVER erase their support of DOMA & silence on #LGBT #LGBTQ rights until it is politically aventageous.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "199": {
+        "sentence": "[hillary] .@davelevinthal Operating a shredder, now @user is WAY more adept at using THAT! #WakeUpAmerica #TCOT #OhHillNO!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "200": {
+        "sentence": "[hillary] @user @user I'm not a Genitalian",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "201": {
+        "sentence": "[hillary] .@NewtGingrich on @user \"She's very formidable... she's a very competent person.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "202": {
+        "sentence": "[hillary] Remember back when #CrackerBarrel gave in 2 #PoliticalCorrectness over #DuckDynasty ? #Wakeup #NASCAR  b4 it's to late  #tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "203": {
+        "sentence": "[hillary] @user thank you sir. It's an honor to hear it. USA for life. Spread this for me. #RememberBenghazi2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "204": {
+        "sentence": "[hillary] Hillary's campaign raised $45 million  91% of all donations were $100 or less  This is a record. Beating Obama's record in '11",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "205": {
+        "sentence": "[hillary] @user @user Why is there no outrage about all the smoke & mirrors w/ this candidate? Are you hiding Hill! #SpillHill",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "206": {
+        "sentence": "[hillary] EVERYDAY AMERICANS AND THEIR FAMILIES NEED A CHAMPION AND HILLARY WILL BE THAT CHAMPION.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "207": {
+        "sentence": "[hillary] My vote is definitely for Hillary. I don't want Bush's dumb ass. Don't want Trump either.  #HillaryClinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "208": {
+        "sentence": "[hillary] @user @user @user And why are major media outlets not exposing Hillary's blatant flip flopping on this issue.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "209": {
+        "sentence": "[hillary] @user literally the greatest video I have ever seen.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "210": {
+        "sentence": "[hillary] @user @user Yes. You make me proud. Socialism is the answer, which leads to communism. We will succeed.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "211": {
+        "sentence": "[hillary] @user I love Bern, but it's not his time!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "212": {
+        "sentence": "[hillary] .@HillaryClinton The spatula seems appropriate, given that it can be used to easily flip positions if the heat gets to high.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "213": {
+        "sentence": "[hillary] I support Bernie on account USA needs a new direction but, if he loses in primary ,I'll support Hillary Clinton. #Sanders2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "214": {
+        "sentence": "[hillary] RT @user Huge cheer for universal child care and early childhood education.",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "215": {
+        "sentence": "[hillary] .@GoldenTalon @user @user  On the contrary, I am happy she will win. I enjoy seeing Liberal cities burn GO",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "216": {
+        "sentence": "[hillary] @user Stop promoting @user She is a liar. Just like her impeached husband. #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "217": {
+        "sentence": "[hillary] @user @user is that why she and @user take that #Saudi money? #SaudiCables #SaudiCables #clinton2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "218": {
+        "sentence": "[hillary] @user @user WTF? This just keeps getting crazier!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "219": {
+        "sentence": "[hillary] White, middle-aged men did a pretty good job leading this Country for 230 yrs. Racist? Sexist? No, I'm a realist.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "220": {
+        "sentence": "[hillary] @user I love a good sale. Money well spent. 2 birds with 1stone. #LoveWins",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "221": {
+        "sentence": "[hillary] YES! Community policing is answer to rebuilding trust in our communities between law enforcement and the people they serve.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "222": {
+        "sentence": "[hillary] @user  \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "223": {
+        "sentence": "[hillary] @user Did your rich Saudi donors, who execute gays, join the team? #Hypocrite #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "224": {
+        "sentence": "[hillary] @user I do a stump speech. It on the stump in the park. attendance mandatory.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "225": {
+        "sentence": "[hillary] @user Says the millionaire politician who accepts $$$ from countries that execute gays. #Hypocrite #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "226": {
+        "sentence": "[hillary] @user Yes I can and will.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "227": {
+        "sentence": "[hillary] Low key it would be interesting to have a female president.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "228": {
+        "sentence": "[hillary] @user Emails missing and incomplete? Who'd of thunk it?  I'M ABOVE THE LAW and the rest of you peons! JUST TRUST ME!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "229": {
+        "sentence": "[hillary] @user @user @user @user  we love Joe and Bernie--but they ARE too OLD--they would end up a #OneTerm President",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "230": {
+        "sentence": "[hillary] Hillary is our best choice if we truly want to continue being a progressive nation. #Ohio",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "231": {
+        "sentence": "[hillary] 3. Fixing America's political system by getting rid of \"unaccountable\" money, and 4. Protecting the country.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "232": {
+        "sentence": "[hillary] Before leaving my dad's I took the liberty in framing and put up the pictures he has meeting Hillary and Bill Clinton in '92",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "233": {
+        "sentence": "[hillary] My how times have changed: @user has focused his attacks on @user not @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "234": {
+        "sentence": "[hillary] It is offensive when the mexican flag flies on US soil. California state capital. #Lovewins #univision #foxnews #DonaldTrump",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "235": {
+        "sentence": "[hillary] @user i think the main problem is having your foot in your mouth in the first place.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "236": {
+        "sentence": "[hillary] My liberty depends on you being free too. President Obama",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "237": {
+        "sentence": "[hillary] @user Haha, I LOVE your header!",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "238": {
+        "sentence": "[hillary] If I run for office this will be my original logo:          M   #libertynothillary  #HillNo #tcot #UniteBlue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "239": {
+        "sentence": "[hillary] I guarantee Hillary could care less about black rights.  If Obama did, blacks wouldn't be in the same predicament still.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "240": {
+        "sentence": "[hillary] Is a Eric Holder making 7 figures in the financial industry he protected from prosecution, yet?  Why do Libs love 1%ers?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "241": {
+        "sentence": "[hillary] All Americans have value to our society, it's called a vote. #LiberalLogic    #InternationalJokeDay",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "242": {
+        "sentence": "[hillary] How many poor kids could $2.5 billion feed?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "243": {
+        "sentence": "[hillary] Why is HRC so popular?  This deceptive socialist accomplished nothing. Is only wife of an impeached President, who enabled UBL.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "244": {
+        "sentence": "[hillary] RT .@ChuckNellis  .@HillaryClinton name change; it's no longer HRC it's now Hillary Uranium #Benghazi Clinton. Take note.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "245": {
+        "sentence": "[hillary] @user @user we need to re-establish a #global system dominated by love and affection have #moral_humane RT",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "246": {
+        "sentence": "[hillary] I always joke about anything political bc if I were serious I'd end up offending people and not realize it.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "247": {
+        "sentence": "[hillary] Hillary flew on private jet to speak to speak about Income & Equality. Dinner plates were $2700.00 ! #EqualityForAll #PJNET #CCOT",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "248": {
+        "sentence": "[hillary] @user won't be there. I'm supporting @user for President. #lgbtrights #ACAWorks",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "249": {
+        "sentence": "[hillary] @user those of us that also have a brain will be voting against Hillary...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "250": {
+        "sentence": "[hillary] Fantastic Emmet County Dem meeting tonight in Estherville. Glad to meet some @user supporters!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "251": {
+        "sentence": "[hillary] @user @user you could never dream to be as intelligent as she is",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "252": {
+        "sentence": "[hillary] My birthday is on July 24th, if anyone needs a gift idea #ChillaryClinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "253": {
+        "sentence": "[hillary] @user @user Thank you so much for RTs and FAVs, Eloisa and Thomas!!! #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "254": {
+        "sentence": "[hillary] @user @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "255": {
+        "sentence": "[hillary] Let's shatter the glass ceiling! - @user #VAdems",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "256": {
+        "sentence": "[hillary] @user I agree, these are better than what you had before, like a severe cold is better than pneumonia. Good luck.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "257": {
+        "sentence": "[hillary] Hillary needs to go to a Sheetz gas station after 10 pm to see the real America.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "258": {
+        "sentence": "[hillary] Hilliary: I provided all work related emails  State Dept: There are work related emails you didn't provide  #Hillaredacted",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "259": {
+        "sentence": "[hillary] @user @user I want the first female to be competent.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "260": {
+        "sentence": "[hillary] I want to go back in time to when men and women couldn't appear in the same yearbook as each other #old school",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "261": {
+        "sentence": "[hillary] Sorry, Hillary's new normal folk image doesn't take away from Behgnazi & her 0 foreign policy successes as Secretary of State.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "262": {
+        "sentence": "[hillary] The only Intelligent Choice for USA is Hillary Clinton....You can not afford to stay HOME ...you must VOTE and VOTE #UniteBlue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "263": {
+        "sentence": "[hillary] @user Facts confirm what we knew. Used server to prevent e-mails from becoming public records. Like Obama, no transparency.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "264": {
+        "sentence": "[hillary] @user   YAWNzzzzzzzzzzzzzz could keep the z's going for the full amt of Tweet characters but you get the point.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "265": {
+        "sentence": "[hillary] RT @user 2nd tweet-#POTUS2016 candidates #guncontrol Read article-esp #JebBush (make #GunViolence worse) & #GunSen...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "266": {
+        "sentence": "[hillary] @user You have proven your dishonesty once again in flip flopping on this issue. People know you were opposed before.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "267": {
+        "sentence": "[hillary] I'd love for some reporter to ask, \"Sec Clinton, will u b returning the White House china, if elected? Or did u already hock it?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "268": {
+        "sentence": "[hillary] And the working american tax payer keeps on paying for the unethical liberals who want to destroy this great country of ours.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "269": {
+        "sentence": "[hillary] @user @user @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "270": {
+        "sentence": "[hillary] You cant fix stupid, might not be able to vote them out either.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "271": {
+        "sentence": "[hillary] @user he made a careless mistake, she deliberately broke many laws & still lies about it.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "272": {
+        "sentence": "[hillary] @user @user @user @user She's too old to understand the internet...that she can be fact checked.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "273": {
+        "sentence": "[hillary] @user @user @user   @user The whole #world is supporting you.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "274": {
+        "sentence": "[hillary] @user tolerance at its best! Do as I say not as I do",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "275": {
+        "sentence": "[hillary] @user Hahahaha how much are you going to charge them!!!! #NoHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "276": {
+        "sentence": "[hillary] @user Results matter. U may feel less safe, but that is ur mental health issues. No 9/11s on Obama's watch",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "277": {
+        "sentence": "[hillary] I'm on the edge of my seat to start volunteering for @user 's presidential campaign!  So excited!!  #cantwait",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "278": {
+        "sentence": "[hillary] Come visit me at the Jefferson County Fair! Representative Curt Hanson will tell a joke and I'll tell a story about why vote",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "279": {
+        "sentence": "[hillary] Is there a Govt restart button? Someone needs to push that thing. #RememberBenghazi2016 #PatriotsWillRise",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "280": {
+        "sentence": "[hillary] @user Obamacare stays and the Confederate flag goes. You guys have had quite the shitty week, haven't you?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "281": {
+        "sentence": "[hillary] @user I'm just hoping we don't have to resurrect the no H8 for Hillary's second term.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "282": {
+        "sentence": "[hillary] Well Strung is what should happed the next time these Hillary-loving ass douches encounter some trees. #RedEye",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "283": {
+        "sentence": "[hillary] @user @user I love it! One of our biggest donors is Saudi Arabia. They support women's rights completely! #GoTeam",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "284": {
+        "sentence": "[hillary] Since #SNL ain't that funny anymore please @user run for president.. if even just for the hilarious debates between you &",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "285": {
+        "sentence": "[hillary] Hillary must have been at the Navy Yard, under sniper fire!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "286": {
+        "sentence": "[hillary] @user Hahahaha combed through emails!!! Bunch of scumbags!!! #NoHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "287": {
+        "sentence": "[hillary] Join the Twitter movement! RT or fav for a mention or follow back!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "288": {
+        "sentence": "[hillary] @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "289": {
+        "sentence": "[hillary] @user Stop raising taxes and let people keep more of their wages! #LibertyNotHillary #StandWithRand",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "290": {
+        "sentence": "[hillary] @user thats why they still have no voting rights.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "291": {
+        "sentence": "[hillary] #Christie2016 you can't claim #Bridgegate wasn't your fault when you were the man behind the wheel. #GOP  #TeaParty #TCOT #DEM",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "292": {
+        "sentence": "[hillary] .@DavidLimbaugh - agree put it back.. But I have a feeling it won't go away.. It will keep coming back!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "293": {
+        "sentence": "[hillary] I'm 19 years old and care about politics and elections.... I feel like I'm 67 years old",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "294": {
+        "sentence": "[hillary] Volunteer with  your local campaign this weekend! Help build Team Hillary - march w/ us in Bethesda! @user #MD",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "295": {
+        "sentence": "[hillary] @user #hillary is most likely a felon many times over but has been protected by the political class.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "296": {
+        "sentence": "[hillary] Very simple: the Clinton's are corrupt.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "297": {
+        "sentence": "[hillary] Gwen being a good leader and training a new volunteer in rock hill.! #FellowsSC #HillaryForSC",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "298": {
+        "sentence": "[hillary] I think it's funny people think Bernie can take on Hillary and Bill",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "299": {
+        "sentence": "[hillary] Hillary can not win. Here's hoping the Dems offer a real candidate like Warren. #Warren2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "300": {
+        "sentence": "[hillary] @user @user @user Yeah, she's a real forward thinker! Lol  #MakeAmericaGreatAgain #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "301": {
+        "sentence": "[hillary] @user @user @user  Why not, they lie about everything else, even when confronted with the truth.  #freeallfour",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "302": {
+        "sentence": "[hillary] Hilly & Barry's Bloody Benghazi Bamboozle #HillaryIceCreamFlavors   #tcot #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "303": {
+        "sentence": "[hillary] #TheDonald can't keep a beauty pageant afloat and wants to be the President?  Aw, hell no.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "304": {
+        "sentence": "[hillary] Madam President Clinton; you have all the gays vote. #jarrid",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "305": {
+        "sentence": "[hillary] @user   Support encourage #HillaryClinton president #UnitedStates world is success of women in  world",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "306": {
+        "sentence": "[hillary] This Friday is, officially, Political Incorrectness day! All day say whatever you want and offend everyone! Yay! #tcot #2A #PC",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "307": {
+        "sentence": "[hillary] /#Leftest #Hippocratic #Domecrats won't vote for #FineLady #MichellBachmann but will vote for #EmailScandal #Benghazi #Killary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "308": {
+        "sentence": "[hillary] 2 million bogus followers on Twitter @user #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "309": {
+        "sentence": "[hillary] @user > since trickle down economics has failed when was the last time a poor person created jobs?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "310": {
+        "sentence": "[hillary] If you cant dazzle them with brilliance, baffle them with bullshit. #HillaryClinton #libstardsareidiots",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "311": {
+        "sentence": "[hillary] @user loving the new colorful profile pic! #loveit",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "312": {
+        "sentence": "[hillary] #everydaysexism Only > @user < may say what sexism is. The rest of y'all shut up.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "313": {
+        "sentence": "[hillary] @user : My name is Rebecca and my grandmother immigrated to Sunnybrook Farm. @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "314": {
+        "sentence": "[hillary] Now that #Hillary is raising money like an incumbent president, can we stop pretending that she won't be the nominee?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "315": {
+        "sentence": "[hillary] I've made my decision, to the shock of no one probably, who I'm supporting",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "316": {
+        "sentence": "[hillary] @user First SCOTUS reaffirms Obamacare, then it legalize gay marriage. Your world is crumbling!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "317": {
+        "sentence": "[hillary] I'm going to apply for the Intern job",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "318": {
+        "sentence": "[hillary] Can't wait to get my #YaaasHillary shirt!  @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "319": {
+        "sentence": "[hillary] @user Compassion the new frontier Hillary will go where she's never gone before She'll need a village & a committee",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "320": {
+        "sentence": "[hillary] @user You can run but you ca't hide. #ClintonFoundationscandal #ClintonCash #emailgate",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "321": {
+        "sentence": "[hillary] @user @user @user @user The whole #world is supporting you.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "322": {
+        "sentence": "[hillary] Congratulations @user on entering the 2016 race for President! You have the support of Jews all over the world!",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "323": {
+        "sentence": "[hillary] Chipotle employees shouldn't complain Hillary left nothing in the tip jar. They're lucky she didn't dip in and help herself",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "324": {
+        "sentence": "[hillary] #BENGHAZI WAIT DID I SAY \"THANK GOD?\" VOTERS? SRY!! MT!! I MEANT \"THANK GOODNESS!\" NO OFFENSE INTENDED! ##tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "325": {
+        "sentence": "[hillary] @user anytime a liberal throws around words like \"truth is\" or \"reality is\" you know they're about to LIE!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "326": {
+        "sentence": "[hillary] Do we call Bill Mr President...the first 1st man of Or mr president the 1st man? Lol #imreadyforhillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "327": {
+        "sentence": "[hillary] The only thing that I would pay money for is to hear Hillary Clinton say \"I QUIT and I'm GUILTY\" that would be worth millions.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "328": {
+        "sentence": "[hillary] crazy to think next up for the Oval Office is either going to be Hillary or a Republican",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "329": {
+        "sentence": "[hillary] @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "330": {
+        "sentence": "[hillary] I hate Hillary Clinton and Obama, please go die together  thrown into the ocean get ripped into prices by sharks.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "331": {
+        "sentence": "[hillary] @user What #Bernie2016 has done is work for DECADES on behalf of the American people not the corporatocracy who own corrupted",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "332": {
+        "sentence": "[hillary] @user had more twitter followers then all four major Republican candidates (Bush, Rubio, Paul, Cruz) COMBINED.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "333": {
+        "sentence": "[hillary] @user @user She is as bad or worse possibly than #Obama and she will continue to break laws as if she is invincible.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "334": {
+        "sentence": "[hillary] @user Here are my thoughts on the ruling: keep your archaic non-science based beliefs out of the laws of our secular nation",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "335": {
+        "sentence": "[hillary] @user @user Hillary's doing the right thing -- staying focus on her campaign.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "336": {
+        "sentence": "[hillary] @user I'd ask #HillaryClinton to stop lying about #Benghazi & #ClintonFoundation ties to #terrorist #muslim #ISIS.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "337": {
+        "sentence": "[hillary] RT @user Are y'all at #UTEP ready for #MarcoRubio in #2016 #Miners #LadyMiners #UniversityOfTexasElPaso #Rubio #New...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "338": {
+        "sentence": "[hillary] @user welcome 2 Twitter~PROUD to be #UNITEBLUE~  #WarOnWomen  #worldpeace  #tngov #TN #socialjustice #AllLivesMatter #unity",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "339": {
+        "sentence": "[hillary] Breaking News: #Hillary trades campaign bus for a broomstick.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "340": {
+        "sentence": "[hillary] RT @user Follow if you stand against Hillary in 2016!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "341": {
+        "sentence": "[hillary] @user @user @user @user @user @user Inaugural tweet from our new account! Go",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "342": {
+        "sentence": "[hillary] Was asked by @user to help with her campaign. Gladly (excitedly) accepted!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "343": {
+        "sentence": "[hillary] How can we expect u to make good financial decisions for the US if u can't manage ur own multimillion $ salary so ur not broke",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "344": {
+        "sentence": "[hillary] over the river and through the woods, and UP WITH HILL WE GO! Yass #HillaryClinton  #Hillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "345": {
+        "sentence": "[hillary] @user @user one can only hope",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "346": {
+        "sentence": "[hillary] @user . Clinton Foundation to keep accepting bribes from foreign governments #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "347": {
+        "sentence": "[hillary] Kind of scares me that there are still thousands of emails that have not been released from Hillary's private emails.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "348": {
+        "sentence": "[hillary] @user @user @user @user @user  I didn't realize #PayToPlayDiplomacy was such a big hit!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "349": {
+        "sentence": "[hillary] @user Your treatment of the press, Amb Stevens' fam, and the intel of the American ppl is enough to send you to jail",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "350": {
+        "sentence": "[hillary] Great day in Emmetsburg meeting with #HillaryClinton supporters and learning more about important issues in Palo Alto county",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "351": {
+        "sentence": "[hillary] #WonderWoman movie, #TheMuppets TV show, #StarWarsVII, #MarriageEquaility #Obama. I guess I can leave social media now. Oh wait",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "352": {
+        "sentence": "[hillary] @user Why is this woman like teflon?  She has committed enuf egregious crimes she should B superglued 2the dang wall!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "353": {
+        "sentence": "[hillary] @user You Flip/Flopped on the Gay marriage issue; must be more votes available with your current view?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "354": {
+        "sentence": "[hillary] @user I notice that you didn't condemn the lawless actions of the rioters.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "355": {
+        "sentence": "[hillary] Only in a SEXIST AS FUK world would we question the \"qualifications\" of a former SECRETARY OF STATE.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "356": {
+        "sentence": "[hillary] I need @user & @user to stop emailing me. I love you, but I need my space. #stillvotingforyou",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "357": {
+        "sentence": "[hillary] @user @user @user The people came to see & hear Hillary not the Press obstructing their view",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "358": {
+        "sentence": "[hillary] @user Does @user have any grasp on reality? I need more than 140 characters to address someone as naive as this man.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "359": {
+        "sentence": "[hillary] @user @user Thank you so much for RT and FAV!!! #WakeUpAmerica #Rubio2016 #Cruz2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "360": {
+        "sentence": "[hillary] @user @user @user  perfect definition of JIBBERISH  #UniteBlue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "361": {
+        "sentence": "[hillary] & I bet that @user is thee best choice for President in 2016she's the next best one for the people  #Vote",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "362": {
+        "sentence": "[hillary] Apparently, putting cocaine in someone's butthole and then waiting for them to fart in your face is the wrong way to get high.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "363": {
+        "sentence": "[hillary] @user @user @user I hear the Peter Gunn theme. She's going to kick some serious GOP ass.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "364": {
+        "sentence": "[hillary] Getting another @user bumper sticker because #LoveWins and 2 just wasn't enough",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "365": {
+        "sentence": "[hillary] I think I am going to vote for Monica Lewinsky's Ex- boyfriends Wife",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "366": {
+        "sentence": "[hillary] @user @user stand on the right side",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "367": {
+        "sentence": "[hillary] .@Theblacksphere #Hillary took a #HypocriticalOath with a vow to do harm to all that cross her. Are you #ReadyForHillary  #GOP2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "368": {
+        "sentence": "[hillary] @user No, she's got the #BlackLivesMatter vote w/o even talking to them.  Most blacks are brainwashed by @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "369": {
+        "sentence": "[hillary] @user @user Let's hope the VOTERS remember! #HillNo",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "370": {
+        "sentence": "[hillary] @user @user @user @user  It will. Otherwise we're guaranteed GOP in control of all 3 branches.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "371": {
+        "sentence": "[hillary] Save an intern.... Keep Bill & Hillary out of the White House.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "372": {
+        "sentence": "[hillary] Insurgent. What will happen if Hillary becomes dictator in chief.",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "373": {
+        "sentence": "[hillary] @user If you think Hillary isn't taking foreign money from Muslim brotherhood, you probably favor Obama as chief justice",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "374": {
+        "sentence": "[hillary] Marriage equality a constitutional right! Woot #HRC2016 #hillaryclinton #readyforhillary #vote #hillaryfor2016 ##mpotus",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "375": {
+        "sentence": "[hillary] @user Awesome video!  Vote for Chelsea's mom.",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "376": {
+        "sentence": "[hillary] @user not good when only @user defends you. Your big mouth & giant ego are your downfall #stupidisasstupiddoes",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "377": {
+        "sentence": "[hillary] Bernie or Hillary? Prefer Bernie but Hillary fine. Either way, Dems gotta stand together in 2016. #FeeltheBern",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "378": {
+        "sentence": "[hillary] Wasn't the original #ScoobyVan also full of unemployed hippies & a stupid dog, who lived to meddle in other people's business?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "379": {
+        "sentence": "[hillary] @user was that \"awkwardness\" or \"awfulness\"? I think the latter",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "380": {
+        "sentence": "[hillary] #BernieSanders is running for president, don't the #democrats already have one really old guy running??",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "381": {
+        "sentence": "[hillary] 'Hillary-speak' campaign rhetoric is going to be the death of me. @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "382": {
+        "sentence": "[hillary] @user super out of touch and stupid.   Please go away. #NYCPride #NYC",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "383": {
+        "sentence": "[hillary] #Putin, #NothingMoreAmericanThan voting for a politician to lead the country when she can't even handle email. #think",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "384": {
+        "sentence": "[hillary] @user @user how many men are getting their dicks sucked daily in congress, etc and no one gives a shit...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "385": {
+        "sentence": "[hillary] @user @user @user @user @user Fine, they can leave USA & never come back. #OiP #Cruz2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "386": {
+        "sentence": "[hillary] @user IM HIGH ON HASHTAGS RIGHT NOW I CANT HELP MYSELF #mypresident",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "387": {
+        "sentence": "[hillary] @user I agree with her previous stance; and I'm sure she still believes in what was said before.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "388": {
+        "sentence": "[hillary] @user i love bernie because he ain't",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "389": {
+        "sentence": "[hillary] @user @user @user @user @user Without the blacks and minority voters? NO, Won't happen!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "390": {
+        "sentence": "[hillary] Never vote for @user \"for the survival of our country\" #LoveWins",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "391": {
+        "sentence": "[hillary] @user @user SOS OBAMA Who?? @user ?? :-))))  Are you joking? #StopDilma #StopLula #StopForodeSaoPaulo",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "392": {
+        "sentence": "[hillary] I bet Leslie Knope would be so happy about",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "393": {
+        "sentence": "[hillary] @user End lawless #ClintonFoundation. Jail Butcher of #Benghazi. #Arrest rapist #BillClinton. #HillaryClinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "394": {
+        "sentence": "[hillary] You're a idiot if you vote for Hillary, her and Obama are The Epitome  of what's wrong with this country #Benghazi",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "395": {
+        "sentence": "[hillary] HER NAME IS RIO AND SHE DANCES IN THE SANAAAAAND!!! WHOOOO!! #tcOT",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "396": {
+        "sentence": "[hillary] @user Especially the paid union lackies who have no idea why their there. Propaganda machine spinning overtime.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "397": {
+        "sentence": "[hillary] @user at least he has a platform",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "398": {
+        "sentence": "[hillary] I'd still rather have Aaron Hernandez as President than Hillary.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "399": {
+        "sentence": "[hillary] I don't want to be appointed to an Ambassador post.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "400": {
+        "sentence": "[hillary] Ding Dong ____ _____ __ ____",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "401": {
+        "sentence": "[hillary] #LoveWins on the day I get my Hillary gear! #Yaaas #Pride",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "402": {
+        "sentence": "[hillary] RT @user Thanks @user keep sending in the clowns! It makes this upcoming election very entertaining #latinos2016 #Rock...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "403": {
+        "sentence": "[hillary] Hillary's campaign events are scripted dog & pony shows designed to shelter her from vetting b4 the coronation",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "404": {
+        "sentence": "[hillary] @user @user I'm down to help for 2016 election.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "405": {
+        "sentence": "[hillary] @user @user @user @user What her emails? They released the rest all very boring.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "406": {
+        "sentence": "[hillary] Casually hangin' with @user on a conference call while taking a break at #ACUHOI.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "407": {
+        "sentence": "[hillary] @user Pretty sure you're gonna lose out on a lot of hypocritical #Christian votes by pretending to care about #LGBT",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "408": {
+        "sentence": "[hillary] Dick Morris: @user is \"fundamentally corrupt\". He should know! #copolitics  #wcs15",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "409": {
+        "sentence": "[hillary] I've been doing my reading and I do have to to say, I'm wildly impressed by Hillary Clinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "410": {
+        "sentence": "[hillary] @user @user  GET OUT OF MY STATE YOU BUM! #UniteBlue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "411": {
+        "sentence": "[hillary] Those aren't pantsuits. They are camouflage outfits carefully tailored to minimize silhouette. Think stealthsuits.Very high tech.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "412": {
+        "sentence": "[hillary] @user will pick @user for VP -Mark my tweet. #UnstoppableTicket #ElizabethWarren",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "413": {
+        "sentence": "[hillary] I love the smell of Hillary in the morning. It smells like Republican Victory. #TedCruz2016 #MarcoRubio",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "414": {
+        "sentence": "[hillary] @user lied about the cost of the gala, she was fined for it, but if it were @user they'd be in jail  Unfit for office",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "415": {
+        "sentence": "[hillary] I think I'll take @user over @user now.. and that is scary to say.  #badchristianvalues",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "416": {
+        "sentence": "[hillary] The kind of Gov that Liberals promise you can only be achieved and sustained with a Conservative Government.   #HeatWave #tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "417": {
+        "sentence": "[hillary] @user @user @user @user He is what he is and it doesn't resonate with minority and black voters!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "418": {
+        "sentence": "[hillary] Would you wanna be in a long term relationship with some bitch that hides her emails, & lies to your face? Then #Dontvote",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "419": {
+        "sentence": "[hillary] @user @user serious, if trump runs you'll get a trump tattoo? Calling the Donald!!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "420": {
+        "sentence": "[hillary] .@HillaryClinton What's the ambient temperature in #Hell today? Use that as a guide!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "421": {
+        "sentence": "[hillary] A Black President,Healthcare 4 all, Marriage Equality...what's next?..a Woman President?!Damn RIGHT! #SCOTUS #MarriageEquality",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "422": {
+        "sentence": "[hillary] @user @user Hillary for Prez = Obama's third term and that's the last thing we need!!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "423": {
+        "sentence": "[hillary] @user  Broke, as in Dead broke\" Elitist Nauseating Get behind the rope  Hateful Arrogant Z Ideologue  Someone else add Z.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "424": {
+        "sentence": "[hillary] @user @user if you're the best your side has to offer, we have nothing to worry about, slick.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "425": {
+        "sentence": "[hillary] So excited to hear @user speak here at @user in #Hanover #HillaryinNH @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "426": {
+        "sentence": "[hillary] @user will not let our enemies take advantage of us like Obama is doing & Hillary will do! @user #NewAmericanCentury",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "427": {
+        "sentence": "[hillary] Hillary Clinton keeps sending me emails, and when I try to unsubscribe, I get an error message. THIS IS CANCER",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "428": {
+        "sentence": "[hillary] 2 people that are surprising? Trump &Fiorina. Why? Cause they're being honest w/what they think.  Obama built that.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "429": {
+        "sentence": "[hillary] @user take that, Marco Rubio. @user cannot pander to the Latino vote while pushing policies that hurt the community most.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "430": {
+        "sentence": "[hillary] Hillary will get past the primaries cause Dem voters don't think she can do any wrong. But she will be beat in November",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "431": {
+        "sentence": "[hillary] Bill Clinton just wants to be the first dude to be President and bang one.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "432": {
+        "sentence": "[hillary] RT @user Who in #CorpusChristi is ready for #MarcoRubio in #2016 #Hooks #CC #Texas #TX #361 #KeepTexasRed #GOP #Tea...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "433": {
+        "sentence": "[hillary] Always aim high,work hard, & care deeply about what U believe in...when U stumble, keep faith. HILLARY CLINTON @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "434": {
+        "sentence": "[hillary] @user  Heaven forbid anyone invade the space of the Queen of Lies. -_-",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "435": {
+        "sentence": "[hillary] Y did #randpaul take donations from a #WhiteSupremacy group after shaking hands with black leaders? #BlackLivesMatter #gop",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "436": {
+        "sentence": "[hillary] As much as @user poll numbers have jumped I still have Hillary winning the Dem. nomination.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "437": {
+        "sentence": "[hillary] @user Thanks for the follow, may God bless you and your family !  #freeallfour",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "438": {
+        "sentence": "[hillary] Saudi Arabia imprisons & flogs rape victims. \"Women's champion\" @user has accepted MILLIONS $$$ from Saudi govt #tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "439": {
+        "sentence": "[hillary] if Hillary wins the election there's a chance we might move to Australia. #HILLARY4PRES",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "440": {
+        "sentence": "[hillary] Pundits say Jim Webb facing uphill battle with Hillary.  Really, it's with Bernie for the anti-Hillary vote.  #JimWebb",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "441": {
+        "sentence": "[hillary] @user @user is not qualified b/c he eats $82,000 in snacks & b/c of D corruption of #Bridgegate  A BIG FAT BULLY!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "442": {
+        "sentence": "[hillary] #StopHillary2016 @user if there was a woman with integrity and honesty I would vote for such as woman president, NO",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "443": {
+        "sentence": "[hillary] So when all you brave patriots stop Hillary, who you going to replace her with, Jeb Bush? LOL. #losers",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "444": {
+        "sentence": "[hillary] @user @user @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "445": {
+        "sentence": "[hillary] Apple and Walmart = MADE IN CHINA Why does our country continue to sell us out to China in every way possible? #AppleMusic",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "446": {
+        "sentence": "[hillary] Sen. Kaine (D-VA) on #SCOTUSMarriage: \"What a great victory!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "447": {
+        "sentence": "[hillary] @user  \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "448": {
+        "sentence": "[hillary] RT @user Democrats are Red, Obama is a Communist, I'm a true Patriot, So stop Hillary.  #tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "449": {
+        "sentence": "[hillary] @user is the only honest voice of the @user and that should scare the shit out of everyone!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "450": {
+        "sentence": "[hillary] Because Communist Breadlines are not my thing! #NoHillary #WhyImNotVotingForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "451": {
+        "sentence": "[hillary] Where's the campaign store is the real question? I am ready to buy some Hillary gear",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "452": {
+        "sentence": "[hillary] So we're to believe that \"Santa\" is a hairstylist?   Um... okay. You often need code for that. #Lies",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "453": {
+        "sentence": "[hillary] Federal gov't social spending 61% of budget. Federal gov't defense spending 22% of budget. Something is definitely wrong here.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "454": {
+        "sentence": "[hillary] Didn't realize Bob Dole was mentioned in Tupac's \"How do u want it\" #YesterdaysLeaders",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "455": {
+        "sentence": "[hillary] @user @user  Don't care for #Fiorina, but it seems she taking the #sexist gut punches by the #media. #MSM",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "456": {
+        "sentence": "[hillary] Dude, why can't Hillary run a fax machine?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "457": {
+        "sentence": "[hillary] #HillaryClinton has yet to release @user donors... Public deserves disclosure. #Scandals #lies #Clintons",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "458": {
+        "sentence": "[hillary] @user That woman is so corrupt she can't even have a truthful thought.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "459": {
+        "sentence": "[hillary] Just think how many emails Hillary Clinton can delete with today's #leapsecond",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "460": {
+        "sentence": "[hillary] YAAAS, Hillary! @user wins best dressed here at the #Merrimack 4th of July parade! #HillaryforNH",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "461": {
+        "sentence": "[hillary] One of Hillary Clinton's biggest idols is Margaret Sanger, who called for the extermination of colored people.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "462": {
+        "sentence": "[hillary] WHO'S READY FOR A DAY OF ACTION?! I know I am! #FellowsSC",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "463": {
+        "sentence": "[hillary] My dad told me he's voting for Hillary. I'm so proud. LOL",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "464": {
+        "sentence": "[hillary] Human rights are women's rights and women's rights are human rights. - Hillary Clinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "465": {
+        "sentence": "[hillary] Hillary: stop pretending you were supporting the LGBT people when you opposed them until 2013. You are a lying conniving human",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "466": {
+        "sentence": "[hillary] @user not at all I think the statute of limitations has expired plus I can always have a driver ala",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "467": {
+        "sentence": "[hillary] @user Afterall, they're just a poor black family trying to pay the bills!  @user #WhyImNotVotingForHillary #TCOT",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "468": {
+        "sentence": "[hillary] Hillary had just enough time to doctor her email inbox to her advantage before releasing them.... hahaha #justkidding",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "469": {
+        "sentence": "[hillary] @user Of course @user is silent. That insures she doesn't have 2 stand 4 ANYTHING & less chance of offending voters",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "470": {
+        "sentence": "[hillary] RT @user Is everyone in #ElPaso #Texas ready for president #MarcoRubio #UTEP #NewAmericanCentury #2016 #Future #Rub...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "471": {
+        "sentence": "[hillary] @user WE HAVE A TROLL ! #morningjoe #unitedblue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "472": {
+        "sentence": "[hillary] @user @user at least he didn't lose an embassy, cover up a murder, or burn govt emails.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "473": {
+        "sentence": "[hillary] .@gailtalk @user Of course it was. She'll be handled every step of the way. They can't risk her unscripted.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "474": {
+        "sentence": "[hillary] Nothing says \"I'm Every Woman\" like 10 Democrat staffers in a machine shop in #Iowa right @user #NotReadyForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "475": {
+        "sentence": "[hillary] Whoever is up now let it be known that support for #MarcoRubio never sleeps! We promote the #NewAmericanCentury 24/7 #Texas #TX",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "476": {
+        "sentence": "[hillary] 297 days until I can register to vote!!1 year 193 days until Election Day #RockTheVote #democrats #everyvotecounts",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "477": {
+        "sentence": "[hillary] Win with the Blacks. Put some of your focus on the racial tension between Blacks and Whites.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "478": {
+        "sentence": "[hillary] @user i am portuguese and i support your campaign! Best luck! The world need a person and a women like you! #USA",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "479": {
+        "sentence": "[hillary] Hillary can't use a fucking fax machine but you idiots are going to vote for her to be President?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "480": {
+        "sentence": "[hillary] #AskPOTUS Would you fire the #GOP congress for not doing their job if you could? #GOPFail",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "481": {
+        "sentence": "[hillary] #HillaryDebateQuestion So you profess admiration for #MargaretSanger who wanted to rid the country of \"negros\". Explain please?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "482": {
+        "sentence": "[hillary] @user @user @user @user I'm voting in the Democrat primary this year...to support @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "483": {
+        "sentence": "[hillary] Hillary Clinton makes Nixon look like an amateur schoolboy #ClintonCash #ClintonFoundation #Clinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "484": {
+        "sentence": "[hillary] @user Thank you so much for the follow and the FAV, Jeane!!!  Gods' best to you! #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "485": {
+        "sentence": "[hillary] #Hillary's still very weak among grassroots - as shown by how strong #BernieSanders got how fast on how little. @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "486": {
+        "sentence": "[hillary] @user @user That doesn't leave much to talk about, then, does it?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "487": {
+        "sentence": "[hillary] @user hahaha. He is some kind of special..  this is why Hillary's going to win! Hahaha.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "488": {
+        "sentence": "[hillary] @user @user @user Thanks so much for this article!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "489": {
+        "sentence": "[hillary] .@FoxNews @user ok.. So where are these emails coming from? Didnt @user already say the server was erased? #LIES",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "490": {
+        "sentence": "[hillary] @user is opening 10 more offices in Iowa this week.  She's not playing around! #iacaucus",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "491": {
+        "sentence": "[hillary] @user @user @user #VoteForHillary @user isn't racist. A leader who demands #EqualityForAll",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "492": {
+        "sentence": "[hillary] @user @user lol!!!!  That is one of the funniest things I've heard in a while!!!!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "493": {
+        "sentence": "[hillary] Norman Hsu illegally donated $850,000 to @user there is evidence he worked for China.  White House for sale.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "494": {
+        "sentence": "[hillary] @user said #AllLivesMatter just like she said marriage was between a man and a woman! Giver her a few more years",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "495": {
+        "sentence": "[hillary] @user @user @user Thank you for RTs!!! #WakeUpAmerica #dumpboehner #ditchmitch",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "496": {
+        "sentence": "[hillary] 2016 is going to be a great year. Rush Limbaugh's contract is over and he will be dropped by so many. Liberal victory #stoprush",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "497": {
+        "sentence": "[hillary] As late as 2013 #HillaryClinton opposed marriage equality.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "498": {
+        "sentence": "[hillary] @user @user The whole #world is supporting you.",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "499": {
+        "sentence": "[hillary] My sexy daddy Obama had two wins this week. Happy for him & democrats",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "500": {
+        "sentence": "[hillary] Excited to be working with some great #FellowsSC this summer. They're some pretty great people that are fired up for #LetsGo",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "501": {
+        "sentence": "[hillary] @user u get me that book yea?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "502": {
+        "sentence": "[hillary] @user @user @user Actually she should be disqualified from running!How many scams and ethics problems now?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "503": {
+        "sentence": "[hillary] Gov. Chafee, why are you trying to make fetch happen. It's not going to happen.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "504": {
+        "sentence": "[hillary] #HILLARY has been lying for so long that her first fib was in morse code #HillNo2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "505": {
+        "sentence": "[hillary] @user Thanks for the follow! #TheHRCSuperVols for",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "506": {
+        "sentence": "[hillary] #HillaryClinton is hiring #Monsanto lawyers to help her become President. The next president shouldn't be aided by Monsanto",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "507": {
+        "sentence": "[hillary] @user This is why Rand Paul will never be POTUS. #BaltimoreUprising",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "508": {
+        "sentence": "[hillary] @user @user just defending my girl Hillary!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "509": {
+        "sentence": "[hillary] RT @user #Ready because one day girls will say: I want to be President, too.  #ReadyForHillary #haiku",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "510": {
+        "sentence": "[hillary] marijuana? marijuaage equality?? coincidence i think nOT!!11!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "511": {
+        "sentence": "[hillary] Don't you someday want to see a well qualified candidate by the president of the United States? #ReflectingHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "512": {
+        "sentence": "[hillary] Another #Hillary supporter committed to caucus tonight! One more step on the way to winning the Iowa caucus.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "513": {
+        "sentence": "[hillary] I'm in a better place now that I got some coffee, now time to grow these grassroots   #sctweets",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "514": {
+        "sentence": "[hillary] @user is at the top, and has spent her whole career growing government, keeping the deck stacked. #LibertyNotHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "515": {
+        "sentence": "[hillary] @user all the more reason to vote #Democrat in 2016. #ACAworks #GetMoneyOut #RestoreTheVRA #Bernie2016 #waronpoverty",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "516": {
+        "sentence": "[hillary] Can anyone name the jobs #HillaryClinton has been responsible for creating.. Even her security is an entitlement...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "517": {
+        "sentence": "[hillary] @user I think our country is ready for a female pres, it can't ever be Hillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "518": {
+        "sentence": "[hillary] #Hillary is as transparent as a brick wall #LibertyNotHillary",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "519": {
+        "sentence": "[hillary] @user @user are you kidding me...leave her to focus on issues...the next prez",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "520": {
+        "sentence": "[hillary] @user 100% agree. We need a woman like Hillary that can help this country get nursed back together!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "521": {
+        "sentence": "[hillary] @user @user @user Hillary's new Campaign Slogan:  HILLARY - NOTHING TO HIDE EXCEPT THE TRUTH !!!  #TCOT #CCOT",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "522": {
+        "sentence": "[hillary] Wondering what the NEXT idiotic GOP smear against @user will be. It's coming for sure. Just don't know details yet.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "523": {
+        "sentence": "[hillary] @user secret Clinton docs? gee WHAT a surprise!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "524": {
+        "sentence": "[hillary] Bill Clinton Decided against taking out Bin Laden.   And we Got September 11, 2001.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "525": {
+        "sentence": "[hillary] @user @user #freedom_justice_equality_education for innovation and development to make #happy_life in Utopia",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "526": {
+        "sentence": "[hillary] This is not her first time at the rodeo!  @user doesn't care who likes her or not This woman is on a mission #Tough",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "527": {
+        "sentence": "[hillary] @user welcome little sister! Love you!",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "528": {
+        "sentence": "[hillary] Very excited to hear Sen. Klobuchar speak today!",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "529": {
+        "sentence": "[hillary] The Kool-Aid drinking leftanistas continue to close ranks with support for Madame Secretary. WTF? Hillary is a fraud full of lies.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "530": {
+        "sentence": "[hillary] @user @user Open mouth, reveal heart-Margaret Sanger,architect for black genocide @user @user #HillarySoWhite",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "531": {
+        "sentence": "[hillary] Thanks @user for amazing noms for canvassing #FITN",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "532": {
+        "sentence": "[hillary] How anyone can believe a single word that comes out of that woman's mouth is beyond me...",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "533": {
+        "sentence": "[hillary] My mom just told me she and my aunt want to volunteer on @user campaign! I support it!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "534": {
+        "sentence": "[hillary] I am having a really tough time seeing any leaders running for POTUS, quess I will have to wait and see what happens.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "535": {
+        "sentence": "[hillary] LOOKING FORWARD TO #CUBA EXPANDING MAJOR EXPORTS OF PICK UP TRUCKS CONVERTED INTO RAFTS!! SO EXCITING! #tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "536": {
+        "sentence": "[hillary] Support #independent #BernieSanders because he's not a liar. #POTUS #libcrib #democrats #tlot #republicans #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "537": {
+        "sentence": "[hillary] I am just full of myself tonight  #tofunny #funny #funnier #hilarious #HilaryDuff #QuotesOfTheDay #quotestoliveby #quotes",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "538": {
+        "sentence": "[hillary] Saw a bit of @user 's speech & I was proud to hear her plans for policy improvements in our justice system. Thanks!",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "539": {
+        "sentence": "[hillary] #Hillary to stop for #pizza today to garner the #Italian vote. #MSM is worthless. #libertynothillary #HillNo",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "540": {
+        "sentence": "[hillary] @user The more Republicans  talk about social policy the better....for",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "541": {
+        "sentence": "[hillary] Amazing turnout @user . Emotional crowd. RT if agree love wins. #FellowsNV",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "542": {
+        "sentence": "[hillary] @user If @user can do half of what he did then she would be doing is a favor",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "543": {
+        "sentence": "[hillary] @user And, #HandOverTheServer she wiped clean + 30k deleted emails, explains dereliction of duty/lies re #Benghazi,etc #tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "544": {
+        "sentence": "[hillary] @user @user @user whose the opportunist now, #NoHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "545": {
+        "sentence": "[hillary] @user We haven't even had the elections yet.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "546": {
+        "sentence": "[hillary] You know emailgate must be going nowhere when Fox News are hashing out the Bosnia 'sniper fire' story again.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "547": {
+        "sentence": "[hillary] @user in her #Emails @user said there were \"a couple of Facebooks\" on her :) #TotalIncompetence #RedNationRising",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "548": {
+        "sentence": "[hillary] #AskBobby Do you think #HillaryClinton has turned over all of those emails on her private server she destroyed!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "549": {
+        "sentence": "[hillary] @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "550": {
+        "sentence": "[hillary] I'm still so happy my voter ID came in the mail",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "551": {
+        "sentence": "[hillary] @user we just have to hang in there long enough that this idiot doesn't completely destroy the country",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "552": {
+        "sentence": "[hillary] Clinton entitlement is the proverbial American hemorrhoid #tcot #Opinionated",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "553": {
+        "sentence": "[hillary] @user #ayyylmao do #Democrats & other #liberals realize no one wants #HillaryClinton which is #Obamanation 2.0?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "554": {
+        "sentence": "[hillary] I feel confident that @user will win  in 2016.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "555": {
+        "sentence": "[hillary] @user \"to da honies gittin money playing #bleep words like dummies\" #POPPA",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "556": {
+        "sentence": "[hillary] So thankful for all of the volunteers who joined us at Bliss Studio in Fairfield tonight! #Rockstars",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "557": {
+        "sentence": "[hillary] #CPC thinks they can run antisocial personal attack advertising on #socialmedia! LOL! #cdnpoli #StopHarper #FeelTheBern #fnpoli",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "558": {
+        "sentence": "[hillary] H stands for Holding Back e-mails belonging to #WeThePeople #obstructingjustice #WakeUpAmerica #HillaryLiesMatter #UniteBIue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "559": {
+        "sentence": "[hillary] @user @user @user Hillary campaign  will shortly announce that Sanders was born in Canada. Yeah that's it.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "560": {
+        "sentence": "[hillary] hey \"transparent\" @user so...who is \"Santa\"? #LibHack #Pay2Play #Corruptocrat #tcot #Benghazi #VinceFoster #Monica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "561": {
+        "sentence": "[hillary] Thank you for your kind RTs and FAVs @user !!! #WakeUpAmerica #todosmarchamos #Cuba",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "562": {
+        "sentence": "[hillary] I would LMAO if some negro Democrat decides to run for President. #HillaryClinton2016 #HillarysBigAnnouncement #HillarysDonors",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "563": {
+        "sentence": "[hillary] Grateful for the chance to tell the world about my love of many flavors of ice cream! #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "564": {
+        "sentence": "[hillary] Go watch America: Imagine A World Without Her. It'll make you realize how lucky we are to live in the best country on Earth",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "565": {
+        "sentence": "[hillary] @user @user  Support encourage #HillaryClinton president #UnitedStates world is success of women in  world",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "566": {
+        "sentence": "[hillary] I'm #ThatChampion who got kicked off the #Watergate team due to misconduct.  #tcot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "567": {
+        "sentence": "[hillary] Last week = Life (Obamacare, gay marriage)  Today = Death (air pollution, lethal injection)  Elections matter, y'all. #SCOTUS",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "568": {
+        "sentence": "[hillary] Would that the rest of #us were able to escape from #Clinton as well #ClintonCorrectional #HillaryClinton #escapeClinton",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "569": {
+        "sentence": "[hillary] @user @user @user @user @user @user @user That's right!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "570": {
+        "sentence": "[hillary] @user will be the nominee for the Democratic Party. Period. And she's gonna win the Presidency too. #SorryBernie",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "571": {
+        "sentence": "[hillary] @user sir sory mae bi bharat mool ka hu par my hart is for democraet and",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "572": {
+        "sentence": "[hillary] Thank you @user for your support of the LGBT community. On this historic day I thank you for giving us hope.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "573": {
+        "sentence": "[hillary] SLOWLY SLOWLY THE DEBT CRISIS WILL IMPLODE NATIONS CURRENCY #AmericaDeadBrokeSAVE THE DOLLAR NOW",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "574": {
+        "sentence": "[hillary] @user Hillary's emails missing and incomplete? Who'd of thunk it??  JUST TRUST ME!!!",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "575": {
+        "sentence": "[hillary] Thanks @user for participating! WE are lucky to have YOU here in Iowa. #FellowsIA",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "576": {
+        "sentence": "[hillary] If I ever meet Hillary Clinton I will have died and then come back to life b/c I will be so happy #idol",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "577": {
+        "sentence": "[hillary] #hillaryclinton is a champion of data removal.",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "578": {
+        "sentence": "[hillary] @user More lies and hypocrisy. As senator of NY, you clearly said you were opposed to gay marriage.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "579": {
+        "sentence": "[hillary] Gay marriage is a minor setback for Fox News. Tune in for a full collapse on November 8, 2016. Lots of tears and broken hearts.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "580": {
+        "sentence": "[hillary] Our Queen City is currently infested w/ out-of-state plate Priuses driven by millennials w/ Hillary bumper stickers. #MHT",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "581": {
+        "sentence": "[hillary] #INeedMeninist because @user is running for president...do I need to say more?",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "582": {
+        "sentence": "[hillary] Don't get it twisted. A major presidential candidate using her first policy speech to talk about mass incarcertaion.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "583": {
+        "sentence": "[hillary] @user @user Cruz needs to autograph bomb",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "584": {
+        "sentence": "[hillary] @user Women are not a demographic, we are at least 50% of the nation. So a woman is no more symbolic than a man",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "585": {
+        "sentence": "[hillary] America needs a champion!-H  No thanks,@HillaryClinton we don't need a champion, especially if you're that \"champion\".",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "586": {
+        "sentence": "[hillary] Free market capitalism is America's best friend because of constant pressure to innovate & use resources efficiently.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "587": {
+        "sentence": "[hillary] It's great that @user supports GMO crops. It's like the IT scepticism all over again. Science vs belief. #JebBush",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "588": {
+        "sentence": "[hillary] Fox News predicting 3 way marriage-gee we have the Mormons for that!  #morningjoe #unitedblue",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "589": {
+        "sentence": "[hillary] I'm proud to announce I support #HillaryClinton!!!!",
+        "generated_string": "(B) against the target",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "590": {
+        "sentence": "[hillary] #WhyImNotVotingForHillary she calls education a \"non-family enterprise\" #ImCommitted2DefeatHillary Are you? #ncpol @user",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "591": {
+        "sentence": "[hillary] @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol #WakeUpAmerica #StopHillary2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "592": {
+        "sentence": "[hillary] So @user I believe Andrew Fastow beat you to the \"we made mistakes, as many organizations of our size do\" excuse",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "593": {
+        "sentence": "[hillary] Does Hillary really need to run this country? Could we just make her president of the Bingo club at Shady Pines?  #tcot #p2",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "594": {
+        "sentence": "[hillary] @user ITS TIME TO ROPE OFF KILLARY @user DELETE HER OFF YOUR BALLOT SHE IS A CLONE OF SODOM  INSANE OBAMMAD #WakeUpAmerica",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "595": {
+        "sentence": "[hillary] @user @user @user \"@HillaryClinton can't even manage @user and she wants to be @user #lol",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "596": {
+        "sentence": "[hillary] The only way I support Hillary was if Elizabeth Warren ran or Karl Marx was running #2016 #Clinton2016",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "597": {
+        "sentence": "[hillary] Apparently, @user fans don't like to see Hillary's name even implied.  #SheWhoShallNotBeNamedBecauseShesWinning",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "598": {
+        "sentence": "[hillary] @user #HappeningNow optics problem? No the real Hillary Clinton has stood up #ClintonCash #IaVotes",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "599": {
+        "sentence": "[hillary] Students of #BaylorUniversity are y'all ready for #MarcoRubio in #2016 #BU #Baylor #Bears #BaylorBears #NewAmericanCentury #GOP",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "600": {
+        "sentence": "[hillary] 96 commit cards collected for Hillary in Greenville, SC so far! #FellowsSC",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "601": {
+        "sentence": "[hillary] @user So what's your goal for setting up victims for #BillClinton to assault? #HillaryClinton #ChelseasMom #tlot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "602": {
+        "sentence": "[hillary] Let's bring prosperity to the line workers & to the kindergarten teachers!!!- @user #inspiredbyhillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "603": {
+        "sentence": "[hillary] Loved talking with Yvette today about education and women's voices in politics. Can't wait to see her on caucus day! #FellowsIA",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "604": {
+        "sentence": "[hillary] If you need me I'll be screaming like a little baby from now until about ten minutes after @user arrives in #PTown.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "605": {
+        "sentence": "[hillary] I AM A CROOK...and I like it, like it, yes I do #HillaryCampaignSlogan  #WakeUpAmerica #StopHillary2016 #specialreport",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "606": {
+        "sentence": "[hillary] Hillary Clinton vs. Bernie Sanders primary will be like the brawl over applesauce at the retirement home. #ReadyForHillary",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "607": {
+        "sentence": "[hillary] @user you have my support. (Now lets see how many people unfollow me.) #2016election",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "608": {
+        "sentence": "[hillary] #HillaryInNH is like Adolph Hitler in a Synagogue.   #tcot #uniteblue #ctot",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "609": {
+        "sentence": "[hillary] @user - Be interesting to see how Hillary defends same when questioned.  She will eventually have to answer questions.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "610": {
+        "sentence": "[hillary] What a huge win for America! Today is absolutely historic. #EqualityWins #SCOTUSMarriage",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "611": {
+        "sentence": "[hillary] @user I would have to agree, but I would be surprised if he gets the nom. Jeb bush has the money, and he's a moderate.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "612": {
+        "sentence": "[hillary] If Hillary will lock Americans in classrooms during her campaign, she'll have no problems locking us all up whenever she wants.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "613": {
+        "sentence": "[hillary] @user thanks for selling out all the workers who voted for you for pushing FastTrack #sellout",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "614": {
+        "sentence": "[hillary] #Putin, #NothingMoreAmericanThan voting based for a politician to lead the country when she can't even handle email. #think",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 1
+    },
+    "615": {
+        "sentence": "[hillary] @user Love it. It happens in my world too!",
+        "generated_string": "(B)",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "616": {
+        "sentence": "[hillary] .@CaptYonah @user Fine; unethical or illegal quid pro quo uranium deal works for me.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "617": {
+        "sentence": "[hillary] Donald Trump is a joke. His a simpleminded idiot, and I have nothing else to say about him. He can go FUCK him self.",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "618": {
+        "sentence": "[hillary] Bad punning gets worse, not better, over time. Remember that, America",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "619": {
+        "sentence": "[hillary] @user mom has got it going on! #POTUS #ChelseasMom",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    }
+}
